@@ -1,6 +1,105 @@
 {
- "checked_at": "2026-11-28T22:16+09:00",
+ "checked_at": "2026-11-29T07:33+09:00",
  "items": [
+  {
+   "journal": "Medical Imaging Technology",
+   "title": "第44巻総目次",
+   "url": "https://doi.org/10.11409/mit.44.224",
+   "published": "2026-11-29",
+   "authors": "",
+   "added": "2026-11-29",
+   "category": "学術"
+  },
+  {
+   "journal": "Medical Imaging Technology",
+   "title": "CARS2026 参加報告",
+   "url": "https://doi.org/10.11409/mit.44.221",
+   "published": "2026-11-29",
+   "authors": "白川 実昇,植村 宗則",
+   "added": "2026-11-29",
+   "category": "学術"
+  },
+  {
+   "journal": "Medical Imaging Technology",
+   "title": "CARS2026 参加報告",
+   "url": "https://doi.org/10.11409/mit.44.219",
+   "published": "2026-11-29",
+   "authors": "林 優成,植村 宗則",
+   "added": "2026-11-29",
+   "category": "学術"
+  },
+  {
+   "journal": "Medical Imaging Technology",
+   "title": "JAMIT Frontier 2026 開催後記",
+   "url": "https://doi.org/10.11409/mit.44.218",
+   "published": "2026-11-29",
+   "authors": "伊東 隼人",
+   "added": "2026-11-29",
+   "category": "学術"
+  },
+  {
+   "journal": "Medical Imaging Technology",
+   "title": "第45回日本医用画像工学会大会（JAMIT 2026）開催報告",
+   "url": "https://doi.org/10.11409/mit.44.216",
+   "published": "2026-11-29",
+   "authors": "目加田 慶人",
+   "added": "2026-11-29",
+   "category": "学術"
+  },
+  {
+   "journal": "Medical Imaging Technology",
+   "title": "非造影CT画像における肝内血管抽出―非剛体位置合わせに基づく疑似ラベル生成と深層学習―",
+   "url": "https://doi.org/10.11409/mit.44.206",
+   "published": "2026-11-29",
+   "authors": "溝口 翔太,周 向栄,東 華岳,加藤 博基,原 武史,藤田 広志",
+   "added": "2026-11-29",
+   "category": "CT"
+  },
+  {
+   "journal": "Medical Imaging Technology",
+   "title": "AI時代における医用画像の画質評価を考える",
+   "url": "https://doi.org/10.11409/mit.44.200",
+   "published": "2026-11-29",
+   "authors": "丸山 星",
+   "added": "2026-11-29",
+   "category": "AI"
+  },
+  {
+   "journal": "Medical Imaging Technology",
+   "title": "炭素イオン線治療における二次電子制動放射線を用いた三次元ビームモニタリング",
+   "url": "https://doi.org/10.11409/mit.44.195",
+   "published": "2026-11-29",
+   "authors": "津田 路子",
+   "added": "2026-11-29",
+   "category": "学術"
+  },
+  {
+   "journal": "Medical Imaging Technology",
+   "title": "SPECTにおける画像再構成の進歩と臨床応用への課題",
+   "url": "https://doi.org/10.11409/mit.44.189",
+   "published": "2026-11-29",
+   "authors": "皆川 智哉,堀 拳輔,橋本 雄幸",
+   "added": "2026-11-29",
+   "category": "核医学"
+  },
+  {
+   "journal": "Medical Imaging Technology",
+   "title": "カスタムビルド型マイクロCT―基礎と装置開発の実際―",
+   "url": "https://doi.org/10.11409/mit.44.183",
+   "published": "2026-11-29",
+   "authors": "岡本 尚之",
+   "added": "2026-11-29",
+   "category": "CT"
+  },
+  {
+   "journal": "Medical Imaging Technology",
+   "title": "特集／若手研究者による研究解説―医用イメージングを見つめ直す − 序文 −",
+   "url": "https://doi.org/10.11409/mit.44.181",
+   "published": "2026-11-29",
+   "authors": "橋本 二三生",
+   "added": "2026-11-29",
+   "category": "学術"
+  },
   {
    "journal": "日本放射線技術学会雑誌",
    "title": "1.5 T装置における受信コイル構成の違いがarterial spin labelingで得られる脳血流量に与える影響",
