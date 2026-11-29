@@ -12,6 +12,17 @@
   "summary_tried": "2026-11-03"
  },
  {
+  "date": "2026-10-28",
+  "category": "安全管理",
+  "importance": "高",
+  "headline": "医療機器の回収(クラスII)：超音波画像診断装置 EPIQ/Affiniti(汎用超音波画像診断装置)",
+  "summary": "株式会社フィリップス・ジャパン",
+  "why": "自施設に該当する機器・薬剤がないか確認しておきましょう。",
+  "source": "PMDA",
+  "url": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13017",
+  "track": "official"
+ },
+ {
   "date": "2026-10-27",
   "category": "安全管理",
   "importance": "高",
