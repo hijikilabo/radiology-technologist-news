@@ -1,41 +1,6 @@
 {
- "checked_at": "2026-11-30T13:21+09:00",
+ "checked_at": "2026-12-01T00:45+09:00",
  "items": [
-  {
-   "title": "告示研修（基礎研修）",
-   "url": "https://www.jart.jp/seminar/notification-training-basic",
-   "kind": "告示研修",
-   "status": "申込み可",
-   "event_start": "2021-07-31",
-   "event_end": "2027-04-30",
-   "apply_start": "2021-07-31",
-   "apply_end": "2027-03-31",
-   "place": ""
-  },
-  {
-   "title": "人を対象とする生命科学・医学系研究に関する倫理指針オンラインセミナー",
-   "url": "https://www.jart.jp/seminar/ethics-guidelines-seminar",
-   "kind": "生涯教育",
-   "status": "申込み可",
-   "event_start": "2022-11-21",
-   "event_end": "2027-03-31",
-   "apply_start": "2022-11-21",
-   "apply_end": "2027-03-31",
-   "place": ""
-  },
-  {
-   "title": "第35回MRI tech Forum開催のお知らせ",
-   "url": "https://plaza.umin.ac.jp/~JMRTS/dl/MRI tech forum35kai.pdf",
-   "kind": "JMRTS",
-   "status": "",
-   "event_start": "2026-11-30",
-   "event_end": "2026-11-30",
-   "apply_start": "",
-   "apply_end": "",
-   "place": "",
-   "category": "MRI",
-   "source": "日本磁気共鳴専門技術者認定機構"
-  },
   {
    "title": "第51回滋放技MR分科会開催のお知らせ",
    "url": "https://plaza.umin.ac.jp/~JMRTS/dl/shihougi51kai.pdf",
@@ -87,17 +52,6 @@
    "place": "大分",
    "category": "MRI",
    "source": "日本磁気共鳴専門技術者認定機構"
-  },
-  {
-   "title": "2026年度 第2回放射線被ばく相談員講習会",
-   "url": "https://www.jart.jp/seminar/2026年度-第2回放射線被ばく相談員講習会",
-   "kind": "認定資格 放射線被ばく相談員",
-   "status": "申込み不可",
-   "event_start": "2026-12-06",
-   "event_end": "2026-12-06",
-   "apply_start": "2026-09-01",
-   "apply_end": "2026-11-22",
-   "place": ""
   },
   {
    "title": "第46回 さぬき美じょん",
@@ -172,17 +126,6 @@
    "place": "JART"
   },
   {
-   "title": "2026年度第2回放射線取扱主任者定期講習(12/18)",
-   "url": "https://www.jart.jp/seminar/radiation-handler-periodic-training-2026-2nd",
-   "kind": "放射線取扱主任者定期講習",
-   "status": "申込み可",
-   "event_start": "2026-12-18",
-   "event_end": "2026-12-18",
-   "apply_start": "2026-06-08",
-   "apply_end": "2026-12-04",
-   "place": "東京都"
-  },
-  {
    "title": "第30回MR実践・先端講座開催のお知らせ",
    "url": "https://www.jsmrm.jp/modules/meeting/index.php?content_id=5",
    "kind": "JMRTS",
@@ -253,6 +196,17 @@
    "source": "日本磁気共鳴専門技術者認定機構"
   },
   {
+   "title": "2026年度 マネジメント研修会（マネジメントラダーLv5）",
+   "url": "https://www.jart.jp/seminar/2026年度-マネジメント研修会マネジメントラダーlv5",
+   "kind": "生涯教育 マネジメントラダー",
+   "status": "受付前",
+   "event_start": "2027-01-24",
+   "event_end": "2027-01-24",
+   "apply_start": "2026-12-14",
+   "apply_end": "2027-01-08",
+   "place": "JART"
+  },
+  {
    "title": "2026年度第3回 STAT画像所見報告セミナー",
    "url": "https://www.jart.jp/seminar/2026年度第3回-stat画像所見報告セミナー",
    "kind": "生涯教育",
@@ -261,6 +215,39 @@
    "event_end": "2027-01-26",
    "apply_start": "2026-09-15",
    "apply_end": "2027-01-08",
+   "place": "JART"
+  },
+  {
+   "title": "2026年度 マネジメント研修会（マネジメントラダーLv3）",
+   "url": "https://www.jart.jp/seminar/2026年度-マネジメント研修会マネジメントラダーlv3",
+   "kind": "生涯教育 マネジメントラダー",
+   "status": "受付前",
+   "event_start": "2027-01-31",
+   "event_end": "2027-01-31",
+   "apply_start": "2026-12-14",
+   "apply_end": "2027-01-08",
+   "place": "JART"
+  },
+  {
+   "title": "2026年度 マネジメント研修会（マネジメントラダーLv4）",
+   "url": "https://www.jart.jp/seminar/2026年度-マネジメント研修会マネジメントラダーlv4",
+   "kind": "生涯教育 マネジメントラダー",
+   "status": "受付前",
+   "event_start": "2027-02-14",
+   "event_end": "2027-02-14",
+   "apply_start": "2026-12-14",
+   "apply_end": "2027-01-08",
+   "place": "JART"
+  },
+  {
+   "title": "2026年度 放射線被ばく相談員ナイトセミナー",
+   "url": "https://www.jart.jp/seminar/2026年度-放射線被ばく相談員ナイトセミナー",
+   "kind": "生涯教育 放射線被ばく相談員",
+   "status": "受付前",
+   "event_start": "2027-02-25",
+   "event_end": "2027-02-25",
+   "apply_start": "2027-01-08",
+   "apply_end": "2027-02-11",
    "place": "JART"
   },
   {
