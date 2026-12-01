@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-10-27",
+    "category": "教育",
+    "importance": "中",
+    "headline": "令和8年度高知県診療放射線技師学術大会 演題募集",
+    "summary": "",
+    "why": "",
+    "source": "高知県診療放射線技師会",
+    "url": "http://www.kochi-art.org/endaiboshu20261203.pdf",
+    "track": "official",
+    "summary_tried": "2026-12-02"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "CT",
+    "importance": "低",
+    "headline": "RSNA2026 富士フイルム：テーマ：新製品の64列CT「FCT NexaOne」や1.5T超電導MRI「ECHELON Synergy ZeroHelium」が登場 - インナビネット",
+    "summary": "富士フイルム（FUJIFILM Healthcare Americas Corporation）は，「Centered on Innovation. Shaped by Experience.」のテーマの下，多くの経験値をベースにAIをはじめとするさまざまな技術を集約，価値を提供…",
+    "why": "",
+    "source": "インナビネット",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ESDlsWHB4RUFldjk5dl9hT2tfeUFqYmJVOVpiMGhnZEdwU1EtZ2dDbC1KOGU3TTduNWh3dmxxVlZjb3NjTmtwQnZEQ3NCRGRwQWFjMkg2NWREbWwwT1NGdkJEX29nWWVHUVdvVGx3SnQ3YnlpVlNBbmtR?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-02"
+  },
+  {
     "date": "2026-10-26",
     "category": "教育",
     "importance": "中",
@@ -2377,30 +2401,6 @@
     "why": "",
     "source": "Infoseek",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TdC1aVElTRmN4M3U3WXM5UUdTNW54RkVHRXhtblVMTUUyRXhnWmtEbWtHbVZ5d3VZTFRIU1JVeTNhc3YtT3NiLXJ1bFFtdmlZdjNJOS03WENaejBHUmJtZHMwTVIzczhMVURxclVn?oc=5",
-    "track": "general",
-    "summary_tried": "2026-11-05"
-  },
-  {
-    "date": "2026-11-04",
-    "category": "CT",
-    "importance": "低",
-    "headline": "CTやMR導入の画像診断人材教育センター、駒澤大学とシーメンスヘルスケアが開設：医療機器ニュース - MONOist",
-    "summary": "駒澤大学とシーメンスヘルスケアは、産学連携による「画像診断人材教育センター」を開設した。CTやMRなどの実機を導入し、画像診断から放射線治療までを一貫して学べる環境を整えた。",
-    "why": "",
-    "source": "MONOist",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZaDdESS1iVUs2UllaMHdDZ0FEZ0NNTjVVVmFoSHJFd3NmMFZ1Sk96QUQ5bERzLVo0M0NpamRzbEtXZnAta2hWQ3kyTVJfNzBvY1gxN1M5dWZ2YVQ3dXFFM2hGTVhaNjJ1MkhIeWg4bw?oc=5",
-    "track": "general",
-    "summary_tried": "2026-11-05"
-  },
-  {
-    "date": "2026-11-04",
-    "category": "検診",
-    "importance": "低",
-    "headline": "富士フイルムメディカル、対策型がん検診クラウド読影システム発売 胃・肺がん検診画像を一元管理 - 医療テックニュース",
-    "summary": "富士フイルムメディカル（東京・品川区）は11月4日、自治体のがん検診の二次読影支援クラウドシステム「SYNAPSE PCS（シナプスピーシーエス）」を発売したと発表した。",
-    "why": "",
-    "source": "医療テックニュース",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xcGpLV3JZSEw1NFJjY0JFM0F5dDlFeGMwUHd3WFlPbjBIWTRsWmM2TktCQUhJQ0lzdUcxOGdvUGlrajNCZGxZbWh6QmE5R1FQc1c0NmRMVmhIMlc1N3BXVW9zQWk?oc=5",
     "track": "general",
     "summary_tried": "2026-11-05"
   }

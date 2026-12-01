@@ -1,6 +1,24 @@
 {
- "checked_at": "2026-12-01T20:57+09:00",
+ "checked_at": "2026-12-02T07:51+09:00",
  "items": [
+  {
+   "journal": "日本放射線技術学会雑誌",
+   "title": "18 F-フルシクロビンPETのbrain tumorファントム試験における評価指標の基準スライス位置依存性および装置間差",
+   "url": "https://doi.org/10.6009/jjrt.27-1690",
+   "published": "2026-12-02",
+   "authors": "大﨑 洋充,島田 直毅,吉田 ほのか,志賀 まなみ,深井 翔平,相良 裕亮",
+   "added": "2026-12-02",
+   "category": "核医学"
+  },
+  {
+   "journal": "日本放射線技術学会雑誌",
+   "title": "神経内分泌腫瘍における 111 Inおよび 177 Lu SPECT検査の集積の違いに関する検討",
+   "url": "https://doi.org/10.6009/jjrt.27-1670",
+   "published": "2026-12-02",
+   "authors": "大政 亘,清水 敬二,小山 寛之,富張 晋,横尾 宏之,茨木 丈晴,松本 圭一,藤本 寛太,籏谷 雄二",
+   "added": "2026-12-02",
+   "category": "核医学"
+  },
   {
    "journal": "Medical Imaging Technology",
    "title": "第44巻総目次",
