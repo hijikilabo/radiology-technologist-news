@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-10-26",
+    "category": "教育",
+    "importance": "中",
+    "headline": "令和8年度愛媛県原子力災害医療基礎研修（11月開催分）のご案内【 締切10/29 】",
+    "summary": "",
+    "why": "",
+    "source": "高知県診療放射線技師会",
+    "url": "http://www.kochi-art.org/ehimegenshiryoku20261101.pdf",
+    "track": "official",
+    "summary_tried": "2026-12-01"
+  },
+  {
+    "date": "2026-10-26",
+    "category": "血管撮影",
+    "importance": "中",
+    "headline": "「高知県血管造影技術向上お勉強会（KATSUO会）」開催のお知らせ",
+    "summary": "",
+    "why": "",
+    "source": "高知県診療放射線技師会",
+    "url": "http://www.kochi-art.org/KATSUO20261205.pdf",
+    "track": "official",
+    "summary_tried": "2026-12-01"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "安全管理",
+    "importance": "中",
+    "headline": "令和 7 年度放射線対策委託費 国内規制に係る国際放射線防護 委員会刊行物の調査 成果報告書 - 原子力規制委員会",
+    "summary": "",
+    "why": "",
+    "source": "原子力規制委員会",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BVGNIMGV1cENURDY2MGRuRVh2eWZpLWZoeG9YSFc2ZXBRakx1UUFsLUd1bnlJYk00Q2Y4SFFSejF5N1dtenBvSVBTZ1lpS3NwVlE?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-01"
+  },
+  {
     "date": "2026-11-27",
     "category": "検診",
     "importance": "中",
@@ -57,10 +93,10 @@
     "source": "日本診療放射線技師会",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DYmdaNGsyeTNOV195cjBoRHV1dDR1VkYxTVFBajY0VF94M1hXdnBvV3ZmcTNaNnU3Vkdzdm85ZVFiZWQ4MVhZbXBfUVU0TjA4?oc=5",
     "track": "official",
+    "summary_tried": "2026-12-01",
     "event_date": "2026-12-12",
     "event_kind": "開催",
-    "event_place": "",
-    "summary_tried": "2026-12-01"
+    "event_place": ""
   },
   {
     "date": "2026-12-01",
@@ -2367,41 +2403,5 @@
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xcGpLV3JZSEw1NFJjY0JFM0F5dDlFeGMwUHd3WFlPbjBIWTRsWmM2TktCQUhJQ0lzdUcxOGdvUGlrajNCZGxZbWh6QmE5R1FQc1c0NmRMVmhIMlc1N3BXVW9zQWk?oc=5",
     "track": "general",
     "summary_tried": "2026-11-05"
-  },
-  {
-    "date": "2026-11-04",
-    "category": "教育",
-    "importance": "中",
-    "headline": "【日本アイソトープ協会】アイソトープ内用療法講習会のご案内 - 日本医学放射線学会",
-    "summary": "",
-    "why": "",
-    "source": "日本医学放射線学会",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aVVZqT3h3b1Bubk1YZ1A0WGxNam1lZnFHenN1dVJ5STNsUHQ2bGRYa1MtVF84ODJXWjRHa09JVnAtWFd5Wi00c2dkeFhZSkdLem9OUGZMZUl5WUxqTjdWQ3loU3N1YU5hdGc3QTdpOA?oc=5",
-    "track": "general",
-    "summary_tried": "2026-11-05"
-  },
-  {
-    "date": "2026-09-26",
-    "category": "教育",
-    "importance": "中",
-    "headline": "第３０２回美作放射線技師研究会のお知らせ",
-    "summary": "１０月１９日（月） に 津山中央病院 にて開催される 第３０２回 美作放射線技師研究会 のご案内です。",
-    "why": "",
-    "source": "岡山県診療放射線技師会",
-    "url": "https://www.oart.jp/2026/09/26/%e7%ac%ac%ef%bc%93%ef%bc%90%ef%bc%92%e5%9b%9e%e7%be%8e%e4%bd%9c%e6%94%be%e5%b0%84%e7%b7%9a%e6%8a%80%e5%b8%ab%e7%a0%94%e7%a9%b6%e4%bc%9a%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
-    "track": "official",
-    "summary_tried": "2026-11-03"
-  },
-  {
-    "date": "2026-10-27",
-    "category": "教育",
-    "importance": "中",
-    "headline": "令和8年度高知県診療放射線技師学術大会 演題募集",
-    "summary": "",
-    "why": "",
-    "source": "高知県診療放射線技師会",
-    "url": "http://www.kochi-art.org/endaiboshu20261203.pdf",
-    "track": "official",
-    "summary_tried": "2026-11-03"
   }
 ]
