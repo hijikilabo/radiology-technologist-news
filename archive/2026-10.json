@@ -120,6 +120,18 @@
   "summary_tried": "2026-11-03"
  },
  {
+  "date": "2026-10-30",
+  "category": "安全管理",
+  "importance": "高",
+  "headline": "不正アクセスによる情報漏えい等の事案を踏まえたセキュリティ対策の徹底について（注意喚起）",
+  "summary": "大量の個人情報を取り扱う事業者等の情報システムが不正アクセスにより侵入され、個人情報を含むデータが窃取される事案が相次いで確認されています。",
+  "why": "自分の検査で同じ確認漏れが起きないか、問診やチェックの手順を見直すきっかけにしましょう。",
+  "source": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/stf/kinkyu/20261030.html",
+  "track": "official",
+  "summary_tried": "2026-11-03"
+ },
+ {
   "date": "2026-10-29",
   "category": "学術",
   "importance": "低",
@@ -372,6 +384,30 @@
   "source": "読売新聞",
   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzMTJHQXVXc04zaWROOXlIUTRVWDRObENVOG9tT0FOSGMzM19PZ0gtSTZFdUROdGZhMzBxQUFJRmZHSlg0eDVKNTF2M3N5ZFlEZy15d3FoN05BRUptOTZUb0p5Q3hqcHJISzlkZnp3?oc=5",
   "track": "general",
+  "summary_tried": "2026-11-03"
+ },
+ {
+  "date": "2026-10-26",
+  "category": "教育",
+  "importance": "中",
+  "headline": "令和8年度愛媛県原子力災害医療基礎研修（11月開催分）のご案内【 締切10/29 】",
+  "summary": "",
+  "why": "",
+  "source": "高知県診療放射線技師会",
+  "url": "http://www.kochi-art.org/ehimegenshiryoku20261101.pdf",
+  "track": "official",
+  "summary_tried": "2026-11-03"
+ },
+ {
+  "date": "2026-10-26",
+  "category": "血管撮影",
+  "importance": "中",
+  "headline": "「高知県血管造影技術向上お勉強会（KATSUO会）」開催のお知らせ",
+  "summary": "",
+  "why": "",
+  "source": "高知県診療放射線技師会",
+  "url": "http://www.kochi-art.org/KATSUO20261205.pdf",
+  "track": "official",
   "summary_tried": "2026-11-03"
  },
  {
@@ -1101,6 +1137,30 @@
   "why": "推奨内容の変更点を確認し、普段の撮影条件やプロトコルと照らし合わせておきましょう。",
   "source": "日本IVR学会",
   "url": "https://www.jsir.or.jp/about/guide_line/ivr-procedures/",
+  "track": "official",
+  "summary_tried": "2026-11-03"
+ },
+ {
+  "date": "2026-10-15",
+  "category": "教育",
+  "importance": "中",
+  "headline": "第4回今治木曜会学術講演会開催のお知らせ",
+  "summary": "",
+  "why": "",
+  "source": "高知県診療放射線技師会",
+  "url": "http://www.kochi-art.org/imabari20261121.pdf",
+  "track": "official",
+  "summary_tried": "2026-11-03"
+ },
+ {
+  "date": "2026-10-15",
+  "category": "教育",
+  "importance": "中",
+  "headline": "JSAiT in Ibaraki 2026開催のお知らせ",
+  "summary": "",
+  "why": "",
+  "source": "高知県診療放射線技師会",
+  "url": "http://www.kochi-art.org/JSAiT20261031.pdf",
   "track": "official",
   "summary_tried": "2026-11-03"
  },
