@@ -27,7 +27,7 @@ jobs:
     timeout-minutes: 10
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry1.outputs.page_url || steps.deployment_retry2.outputs.page_url }}
     steps:
       - name: Checkout latest published source
         uses: actions/checkout@v6
@@ -45,6 +45,29 @@ jobs:
         uses: actions/upload-pages-artifact@v4
         with:
           path: _site
-      - name: Publish website
+      # GitHub側のアーティファクト取得エラー等の一過性障害で公開が失敗することが
+      # あるため、Publishは最大3回まで自動リトライする（間隔60秒）。
+      # 3回とも失敗したときだけジョブを失敗させ、通知メールが届く状態を保つ。
+      - name: Publish website (attempt 1)
         id: deployment
+        continue-on-error: true
         uses: actions/deploy-pages@v4
+      - name: Wait before retry (attempt 1 failed)
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+      - name: Publish website (attempt 2)
+        id: deployment_retry1
+        if: steps.deployment.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Wait before retry (attempt 2 failed)
+        if: steps.deployment_retry1.outcome == 'failure'
+        run: sleep 60
+      - name: Publish website (attempt 3)
+        id: deployment_retry2
+        if: steps.deployment_retry1.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Fail if all publish attempts failed
+        if: steps.deployment.outcome == 'failure' && steps.deployment_retry1.outcome == 'failure' && steps.deployment_retry2.outcome == 'failure'
+        run: exit 1
