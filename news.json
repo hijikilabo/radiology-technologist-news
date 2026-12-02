@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-11-04",
+    "category": "教育",
+    "importance": "中",
+    "headline": "「令和８年度第３回消化管部会」開催のお知らせ",
+    "summary": "",
+    "why": "",
+    "source": "香川県診療放射線技師会",
+    "url": "https://kagawart.jp/article/data.php?nid=510",
+    "track": "official",
+    "summary_tried": "2026-12-03"
+  },
+  {
     "date": "2026-12-02",
     "category": "核医学",
     "importance": "中",
@@ -2388,20 +2400,5 @@
     "url": "https://www.jbcs.gr.jp/modules/info/index.php?content_id=312",
     "track": "general",
     "summary_tried": "2026-11-05"
-  },
-  {
-    "date": "2026-11-03",
-    "category": "MRI",
-    "importance": "中",
-    "headline": "第6回 MRI fan net Web講演会のご案内　2026年11月18日",
-    "summary": "平素よりMRIfan.netの活動にご理解とご協力を賜り、誠にありがとうございます。MRI&nbsp;fan net&nbsp;事務局です。",
-    "why": "",
-    "source": "MRIfan.net",
-    "url": "https://mrifan.net/blog/23242",
-    "track": "official",
-    "summary_tried": "2026-11-05",
-    "event_date": "2026-11-18",
-    "event_kind": "開催",
-    "event_place": "オンライン"
   }
 ]
