@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-02T07:51+09:00",
+ "checked_at": "2026-12-02T23:01+09:00",
  "items": [
   {
    "title": "第51回滋放技MR分科会開催のお知らせ",
@@ -183,6 +183,19 @@
    "place": "東京都"
   },
   {
+   "title": "第21回東京ＭＲＩ動態機能研究会開催のお知らせ",
+   "url": "https://plaza.umin.ac.jp/~JMRTS/dl/tokyodoutai21kai.pdf",
+   "kind": "JMRTS",
+   "status": "",
+   "event_start": "2027-01-16",
+   "event_end": "2027-01-16",
+   "apply_start": "",
+   "apply_end": "",
+   "place": "東京",
+   "category": "MRI",
+   "source": "日本磁気共鳴専門技術者認定機構"
+  },
+  {
    "title": "第55回横須賀三浦MRI技術研究会開催のお知らせ",
    "url": "https://plaza.umin.ac.jp/~JMRTS/dl/yokosukamiura55kai.pdf",
    "kind": "JMRTS",
@@ -227,6 +240,19 @@
    "apply_start": "2026-12-14",
    "apply_end": "2027-01-08",
    "place": "JART"
+  },
+  {
+   "title": "第12回日本胎児ＭＲＩ研究会開催のお知らせ",
+   "url": "https://plaza.umin.ac.jp/~JMRTS/dl/taijiMR12kai.pdf",
+   "kind": "JMRTS",
+   "status": "",
+   "event_start": "2027-02-07",
+   "event_end": "2027-02-07",
+   "apply_start": "",
+   "apply_end": "",
+   "place": "",
+   "category": "MRI",
+   "source": "日本磁気共鳴専門技術者認定機構"
   },
   {
    "title": "2026年度 マネジメント研修会（マネジメントラダーLv4）",
