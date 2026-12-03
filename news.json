@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-10-07",
+    "category": "CT",
+    "importance": "中",
+    "headline": "X線CT認定技師の皆様へ第10回機構主催講習会(スキルアップセミナー)概要を更新しました。",
+    "summary": "本機構主催スキルアップセミナーについて（日本X線CT専門技師認定機構）",
+    "why": "",
+    "source": "日本X線CT専門技師認定機構",
+    "url": "https://www.ct-ninteikikou.jp/syusai/syusai_info.html#d20261007",
+    "track": "official",
+    "summary_tried": "2026-12-04"
+  },
+  {
+    "date": "2026-10-05",
+    "category": "CT",
+    "importance": "中",
+    "headline": "2026年度X線CT認定技師講習会受講の皆様へX線CT認定技師講習会テキスト(第6版)正誤表とDRLs2025年版についてのご案内を掲載いたしましたのでより必ずご確認ください。",
+    "summary": "X線CT認定技師 テキスト正誤表（日本X線CT専門技師認定機構）",
+    "why": "線量管理やDRLとの比較の考え方を見直すきっかけになります。",
+    "source": "日本X線CT専門技師認定機構",
+    "url": "https://www.ct-ninteikikou.jp/nintei/text.html#d20261005",
+    "track": "official",
+    "summary_tried": "2026-12-04"
+  },
+  {
+    "date": "2026-12-03",
+    "category": "職能",
+    "importance": "中",
+    "headline": "告示研修（実技研修）大阪府2027/02/13 - 日本診療放射線技師会",
+    "summary": "医政発0709第7号に基づく業務範囲の見直しに伴う告示研修（実技研修）です。告示研修（基礎研修）修了者が対象です。開催地：大阪府済生会中津病院。日本診療放射線技師会（JART）が実施します。",
+    "why": "業務範囲の拡大に伴う告示研修です。未受講なら日程と申込方法を確認しておきましょう。",
+    "source": "日本診療放射線技師会",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMDFGUDNRX0Q0WHdHSjlXd1N4V0tPemhNcWRKdk5KQXRKQTNaUFhoNmdlclFYUlhjSWhWMmlhR1FiMEpsb1k1eWVndFJKN3NVeExnWm41OEpiVkxIOTJwcGNtVFg5Tng1LWdxcEdvMlBuVjJSMFNDZ3o5Z2JVckZ2aHZGZGJObEZHcTFsT0ZxYmR6T2ZyWWF6YU5UMkUwbkJRZy11cUdSc3dFLW1iMFFyd19pdFNDRzJsTjB6bXR3TlVsd1lxWmhTZWVjdFRNN1VnY1NZ?oc=5",
+    "track": "official",
+    "event_date": "2027-02-13",
+    "event_kind": "開催",
+    "event_place": "大阪",
+    "summary_tried": "2026-12-04"
+  },
+  {
     "date": "2026-12-02",
     "category": "その他",
     "importance": "中",
@@ -2362,42 +2401,6 @@
     "why": "",
     "source": "高知県診療放射線技師会",
     "url": "http://www.kochi-art.org/seinan20261212.pdf",
-    "track": "official",
-    "summary_tried": "2026-11-05"
-  },
-  {
-    "date": "2026-11-02",
-    "category": "超音波",
-    "importance": "中",
-    "headline": "≪ JSS画像コントロールサーベイ≫コントロールサーベイの受験を開始しました．受験期間は12/4（金）24時まで．",
-    "summary": "",
-    "why": "",
-    "source": "日本超音波検査学会",
-    "url": "https://www.jss.org/news/accuracy/n261102/",
-    "track": "general",
-    "summary_tried": "2026-11-05"
-  },
-  {
-    "date": "2026-10-22",
-    "category": "超音波",
-    "importance": "中",
-    "headline": "早期公開論文が公開されました．",
-    "summary": "「早期公開論文が公開されました．」の詳細はリンク先をご覧ください。",
-    "why": "",
-    "source": "日本超音波検査学会",
-    "url": "https://www.jss.org/news/journal/n261022/",
-    "track": "general",
-    "summary_tried": "2026-11-05"
-  },
-  {
-    "date": "2026-10-16",
-    "category": "CT",
-    "importance": "中",
-    "headline": "2027年度認定技師更新手続きおよび登録情報変更のお願い以下に対象となる認定技師の皆様へお知らせいたします。・認定技師番号：No.00796-01280、No.03265-0390",
-    "summary": "",
-    "why": "",
-    "source": "日本X線CT専門技師認定機構",
-    "url": "https://ct-ninteikikou.jp/form/other/changeinfo#d20261016",
     "track": "official",
     "summary_tried": "2026-11-05"
   }
