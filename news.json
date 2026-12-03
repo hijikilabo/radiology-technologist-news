@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-10-16",
+    "category": "CT",
+    "importance": "中",
+    "headline": "2027年度認定技師更新手続きおよび登録情報変更のお願い以下に対象となる認定技師の皆様へお知らせいたします。・認定技師番号：No.00796-01280、No.03265-0390",
+    "summary": "",
+    "why": "",
+    "source": "日本X線CT専門技師認定機構",
+    "url": "https://ct-ninteikikou.jp/form/other/changeinfo#d20261016",
+    "track": "official",
+    "summary_tried": "2026-12-04"
+  },
+  {
     "date": "2026-10-07",
     "category": "CT",
     "importance": "中",
@@ -33,10 +45,10 @@
     "source": "日本診療放射線技師会",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMDFGUDNRX0Q0WHdHSjlXd1N4V0tPemhNcWRKdk5KQXRKQTNaUFhoNmdlclFYUlhjSWhWMmlhR1FiMEpsb1k1eWVndFJKN3NVeExnWm41OEpiVkxIOTJwcGNtVFg5Tng1LWdxcEdvMlBuVjJSMFNDZ3o5Z2JVckZ2aHZGZGJObEZHcTFsT0ZxYmR6T2ZyWWF6YU5UMkUwbkJRZy11cUdSc3dFLW1iMFFyd19pdFNDRzJsTjB6bXR3TlVsd1lxWmhTZWVjdFRNN1VnY1NZ?oc=5",
     "track": "official",
+    "summary_tried": "2026-12-04",
     "event_date": "2027-02-13",
     "event_kind": "開催",
-    "event_place": "大阪",
-    "summary_tried": "2026-12-04"
+    "event_place": "大阪"
   },
   {
     "date": "2026-12-02",
@@ -2390,18 +2402,6 @@
     "source": "日本医学放射線学会",
     "url": "https://www.radiology.jp/next/info/20261105.html",
     "track": "general",
-    "summary_tried": "2026-11-05"
-  },
-  {
-    "date": "2026-11-05",
-    "category": "教育",
-    "importance": "中",
-    "headline": "西南部画像研究会他 開催のお知らせ",
-    "summary": "",
-    "why": "",
-    "source": "高知県診療放射線技師会",
-    "url": "http://www.kochi-art.org/seinan20261212.pdf",
-    "track": "official",
     "summary_tried": "2026-11-05"
   }
 ]
