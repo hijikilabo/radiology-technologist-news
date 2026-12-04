@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-11-06",
+  "category": "教育",
+  "importance": "中",
+  "headline": "［お知らせ］第54回中部支部学術セミナー",
+  "summary": "さて、 日本放射線技術学会中部支部では下記の通り第 54 回学術セミナーを開催いたします。 今回のテーマは、「肝臓領域の診断・治療」です。 開催形式についてはハイブリッドでの開 催です。不慣れな点もございますが、関係者一同最善を尽くして参りたいと思います。",
+  "why": "",
+  "source": "日本放射線技術学会",
+  "url": "https://www.jsrt.or.jp/data/news/70601/",
+  "track": "general",
+  "summary_tried": "2026-11-06"
+ },
+ {
+  "date": "2026-11-06",
+  "category": "MRI",
+  "importance": "中",
+  "headline": "★SATをかけたのに、そこが消えない！？～意外と知らないSATの位置ずれ～",
+  "summary": "&lt;新企画&gt;「撮像のワンポイントアドバイス」★〜★★★までの難易度を設定し、MRIにおける基本的な注意点や撮像のポイントなどをまとめていくコンテンツです。",
+  "why": "",
+  "source": "MRIfan.net",
+  "url": "https://mrifan.net/blog/23103",
+  "track": "official",
+  "summary_tried": "2026-11-06"
+ },
+ {
   "date": "2026-11-05",
   "category": "CT",
   "importance": "低",
@@ -32,6 +56,54 @@
   "why": "",
   "source": "日本医学放射線学会",
   "url": "https://www.radiology.jp/next/info/20261105.html",
+  "track": "general",
+  "summary_tried": "2026-11-05"
+ },
+ {
+  "date": "2026-11-05",
+  "category": "CT",
+  "importance": "低",
+  "headline": "CT検査ってどんな検査？【放射線技師監修】 Serie Nhl (PYlMlD0pZC) - Unisba Media",
+  "summary": "",
+  "why": "",
+  "source": "Unisba Media",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yVHJxdWV6Skd1eU4zS2dTRkJIUjBLNTFIMHdsTU40Q2RpMk9pSUlBNUE4cXd1am5XU01GZ3FrOTQ2UlVUcEhLQVloSkJHZG91NmxDUVAyd1FnRjNMZklnd2VSb3FMdmIzQVlJ?oc=5",
+  "track": "official",
+  "summary_tried": "2026-11-06"
+ },
+ {
+  "date": "2026-11-05",
+  "category": "安全管理",
+  "importance": "中",
+  "headline": "【重要】「JARTIS」の運用再開について(一部講習会を除く) (PHP脆弱性対応・一部調整中) - 日本診療放射線技師会",
+  "summary": "JARTISの運用再開についてのお知らせです。PHPの脆弱性対応後、主要サービスが復旧しました。ただし、etudesにて運用中の告示研修(基礎研修)等はまだ利用できません。",
+  "why": "会員ページやeラーニングを使う予定があれば、止まる時間や再開の時期を確認しておきましょう。",
+  "source": "日本診療放射線技師会",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1c2RuS2laS2t2dWNaeENSRzJnbmRSRGJ3RTNOcHpiSDcybkswdVZpZzdGbWs2WGJCWnNNYW9FSEtEaWlzbkwzM0dIQlAxXzhGSTJr?oc=5",
+  "track": "official",
+  "summary_tried": "2026-11-06"
+ },
+ {
+  "date": "2026-11-05",
+  "category": "検診",
+  "importance": "中",
+  "headline": "2027年度日本消化器がん検診学会 新規代議員申請に関するお知らせ",
+  "summary": "定款第6条８項にもとづき、代議員補充のため、新規代議員の申請を下記要項にて受け付けます。希望される正会員の方は下記の推薦基準を満たしているかご確認のうえ、申請書類をご提出ください。なお、任期は、2027年6月の代議員会より、2028年6月の代議員会までの1年となります。",
+  "why": "",
+  "source": "日本消化器がん検診学会",
+  "url": "https://www.jsgcs.or.jp/news/archives/1145",
+  "track": "general",
+  "summary_tried": "2026-11-05"
+ },
+ {
+  "date": "2026-11-05",
+  "category": "放射線治療",
+  "importance": "低",
+  "headline": "放射線治療後に前立腺がんが再発…意外と知らない最新の治療選択肢とリスク - ライブドアニュース",
+  "summary": "ひかつ先生がYouTubeで放射線治療後に再発した前立腺がんの治療法を解説した。HIFUなどの局所療法と手術で生存率に大差はなく、手術は合併症リスクが高いという。日本では癒着の影響で手術は少なく、ほぼホルモン療法が選ばれると語っている…",
+  "why": "",
+  "source": "ライブドアニュース",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OUTVPV0F4SXlQRU5mZXR6TVl2c3pGX0NYSTNRSDFsSkFoTnAtWTBQVjdUbzdlYkp6X1BXbGNyVC1kTEdCcFV0Zk1wV0tqdDFQek9WTzI3c2Fybm1YTWZz?oc=5",
   "track": "general",
   "summary_tried": "2026-11-05"
  },
@@ -108,6 +180,18 @@
   "summary_tried": "2026-11-05"
  },
  {
+  "date": "2026-11-04",
+  "category": "教育",
+  "importance": "中",
+  "headline": "【日本アイソトープ協会】アイソトープ内用療法講習会",
+  "summary": "日本アイソトープ協会より講習会に関する周知依頼がございました。 詳細は下記リンクよりご確認ください。",
+  "why": "",
+  "source": "日本医学放射線学会",
+  "url": "https://www.radiology.jp/member_info/relation/20261104_01.html",
+  "track": "general",
+  "summary_tried": "2026-11-06"
+ },
+ {
   "date": "2026-11-03",
   "category": "MRI",
   "importance": "中",
@@ -121,6 +205,18 @@
   "event_date": "2026-11-18",
   "event_kind": "開催",
   "event_place": "オンライン"
+ },
+ {
+  "date": "2026-11-03",
+  "category": "その他",
+  "importance": "中",
+  "headline": "International Day of Radiology (IDoR) 2026",
+  "summary": "日本医学放射線学会（JRS）と欧州放射線学会（ESR）の長きにわたる協力関係の枠組みの一環として、ESR及び来年3月にオーストリアのウィーンで開催される同学会の年次総会である欧州放射線学会議（ECR）について、興味深い情報をお伝えできるのは大変光栄です。",
+  "why": "",
+  "source": "日本医学放射線学会",
+  "url": "https://www.radiology.jp/member_info/esr.html",
+  "track": "general",
+  "summary_tried": "2026-11-06"
  },
  {
   "date": "2026-11-02",
