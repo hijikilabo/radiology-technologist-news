@@ -1,6 +1,18 @@
 [
   {
     "date": "2026-12-04",
+    "category": "マンモグラフィ",
+    "importance": "低",
+    "headline": "【写真・画像】「健康診断を受けていたのに」毎年乳がん検診もステージ3で発覚 がん当事者2人の思い 3枚目 - ABEMA TIMES",
+    "summary": "【写真】出版社に勤めるもんきちさん（46）は、食事や睡眠などの生活習慣に気を配り、健康診断では医師から太鼓判を押されていた。ところがある日、体に違和感を覚えて医療機関を受診。ステージ1のがんと診断された。 一方、毎年乳がん検診を受けていたにもかかわ…",
+    "why": "",
+    "source": "ABEMA TIMES",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NMkptTFh6VkZzc3FtSXd4ZXFqNC1Jb2dnUmtDNjk5ZVc1YmtzTGJQeEVfTHZ6dHZJdmRSaXB1Mi13WEE0SWM3QXFiRHROZzFPTGFwQWU3WlFXenJydU1yZQ?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-05"
+  },
+  {
+    "date": "2026-12-04",
     "category": "その他",
     "importance": "中",
     "headline": "［お知らせ］Pay-easy決済 定期メンテナンスのお知らせ（2027/1/1夜～1/2早朝）",
@@ -2389,18 +2401,6 @@
     "why": "業務範囲の拡大に伴う告示研修です。未受講なら日程と申込方法を確認しておきましょう。",
     "source": "日本診療放射線技師会",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FWVR6MEczVV9vLWdWbDVxU0tHQWtyS2tRTUYyVFUtczNKeDllVXI1Tlk4dElNMXpuRkRkREt1VmdzYXJTcXdDLVB1b1dJTU9uMlE?oc=5",
-    "track": "official",
-    "summary_tried": "2026-11-07"
-  },
-  {
-    "date": "2026-11-05",
-    "category": "教育",
-    "importance": "中",
-    "headline": "【重要】JARTIS復旧に伴うワクチン注射行為実技講習の受講に関する特例措置について - 日本診療放射線技師会",
-    "summary": "JARTISの一時閉鎖からの再開に伴い、ワクチン注射行為実技講習に関する特例措置をお知らせします。受講者は内容を確認してください。",
-    "why": "",
-    "source": "日本診療放射線技師会",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjd255bjQ5a0RCY1JPNVIybWdRQ3ZjSWZISEtPcFhXM3pkeVlzTDJVMExoZmphSXpKV2FWU2VCTVYwMFk5MjVJUVpydTlYUko5NFN3?oc=5",
     "track": "official",
     "summary_tried": "2026-11-07"
   }
