@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-06T13:05+09:00",
-  "added": 2,
+  "checked_at": "2026-12-06T22:47+09:00",
+  "added": 1,
   "total": 200,
   "sources": {
     "医療機能評価機構": {
@@ -47,9 +47,10 @@
       "last_ok": "2026-12-06"
     },
     "日本放射線技術学会 中国・四国支部": {
-      "listed": 10,
-      "picked": 3,
-      "last_ok": "2026-12-06"
+      "error": "URLError: <urlopen error timed out>",
+      "last_ok": "2026-12-06",
+      "failing_since": "2026-12-06",
+      "failing_days": 1
     },
     "岡山県診療放射線技師会": {
       "listed": 10,
@@ -59,7 +60,7 @@
     "愛媛県診療放射線技師会": {
       "listed": 0,
       "picked": 0,
-      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1796529848\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1796529848\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
+      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1796564559\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1796564559\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
       "last_ok": "2026-11-28",
       "failing_since": "2026-11-28",
       "failing_days": 9,
@@ -106,9 +107,10 @@
       "last_ok": "2026-12-06"
     },
     "日本核医学技術学会": {
-      "listed": 10,
-      "picked": 1,
-      "last_ok": "2026-12-06"
+      "error": "URLError: <urlopen error timed out>",
+      "last_ok": "2026-12-06",
+      "failing_since": "2026-12-06",
+      "failing_days": 1
     },
     "日本CT技術学会": {
       "listed": 5,
@@ -131,9 +133,10 @@
       "last_ok": "2026-12-06"
     },
     "日本乳腺甲状腺超音波医学会": {
-      "listed": 10,
-      "picked": 0,
-      "last_ok": "2026-12-06"
+      "error": "URLError: <urlopen error timed out>",
+      "last_ok": "2026-12-06",
+      "failing_since": "2026-12-06",
+      "failing_days": 1
     },
     "日本超音波検査学会": {
       "listed": 10,
@@ -151,9 +154,10 @@
       "last_ok": "2026-12-06"
     },
     "MRIfan.net": {
-      "listed": 10,
-      "picked": 4,
-      "last_ok": "2026-12-06"
+      "error": "URLError: <urlopen error timed out>",
+      "last_ok": "2026-12-06",
+      "failing_since": "2026-12-06",
+      "failing_days": 1
     },
     "PMDA回収クラスI": {
       "listed": 0,
@@ -252,8 +256,8 @@
       "last_ok": "2026-12-06"
     },
     "要約": {
-      "tried": 1,
-      "filled": 1,
+      "tried": 0,
+      "filled": 0,
       "remaining": 0
     },
     "香川県技師会の予定表": {
@@ -268,9 +272,10 @@
       "alerted": true
     },
     "JABTS学術集会": {
-      "listed": 1,
-      "empty_ok": true,
-      "last_ok": "2026-12-06"
+      "error": "URLError: <urlopen error timed out>",
+      "last_ok": "2026-12-06",
+      "failing_since": "2026-12-06",
+      "failing_days": 1
     },
     "MR認定研究会・セミナー": {
       "listed": 11,
