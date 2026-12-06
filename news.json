@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-01",
+    "category": "検診",
+    "importance": "中",
+    "headline": "香川県肺がん検診従事者講習会のご案内",
+    "summary": "香川県健康福祉部健康政策課より、「令和8年度香川県肺がん検診従事者講習会」の開催案内が届いております。 KART会員・非会員問わず参加可能ですので、ご施設の皆さまにもお声がけいただき、ぜひご参加ください。 なお、申込期限は令和9年1月21日(木)となっております。",
+    "why": "",
+    "source": "香川県診療放射線技師会",
+    "url": "https://kagawart.jp/article/data.php?nid=513",
+    "track": "official",
+    "summary_tried": "2026-12-06"
+  },
+  {
     "date": "2026-12-05",
     "category": "その他",
     "importance": "低",
@@ -2389,18 +2401,6 @@
     "why": "",
     "source": "日本放射線技術学会",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YRVZSODFzVFo3MkQzU3Eyc3E3THNLTTlDX3RJTmRSY1Q2ZENQOWxWMy1FWU5laDJxSzhVWGxIS3Q0MHZwcW43eGpPdlIzOF9CQW80enZBWVF0REFDalhJRGl3RQ?oc=5",
-    "track": "general",
-    "summary_tried": "2026-11-08"
-  },
-  {
-    "date": "2026-11-06",
-    "category": "学術",
-    "importance": "中",
-    "headline": "フロントランナーに会いに行こう – 第83回日本放射線技術学会総会学術大会 - 日本放射線技術学会",
-    "summary": "",
-    "why": "",
-    "source": "日本放射線技術学会",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wdXRoN2lhcGwwNnBUWGFCaTY1SEpmUlltV2ozbkswOHNyMzA1TmtEeUNremttQS02TW1FWVhyWE1HMWNJVHlSdFJzOVRIb05xaGZCM01tYTRtTi1PbExPbk9rOA?oc=5",
     "track": "general",
     "summary_tried": "2026-11-08"
   }
