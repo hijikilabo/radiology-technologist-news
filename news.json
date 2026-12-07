@@ -1,6 +1,18 @@
 [
   {
     "date": "2026-12-07",
+    "category": "その他",
+    "importance": "中",
+    "headline": "ホームページメンテナンスのお知らせ（2026年12月9日 10:00）",
+    "summary": "平素より当ホームページをご利用いただき、誠にありがとうございます。 下記の日程において、ホームページメンテナンスを実施いたします。",
+    "why": "",
+    "source": "日本核医学会",
+    "url": "https://jsnm.org/archives/10480/",
+    "track": "official",
+    "summary_tried": "2026-12-07"
+  },
+  {
+    "date": "2026-12-07",
     "category": "制度",
     "importance": "中",
     "headline": "［案内板］技術士制度・試験講習会（日本原子力学会主催）のご案内",
@@ -2389,18 +2401,6 @@
     "why": "",
     "source": "日本超音波医学会",
     "url": "https://www.jsum.or.jp/members/news/20261109/?utm_source=rss&utm_medium=rss&utm_campaign=20261109",
-    "track": "general",
-    "summary_tried": "2026-11-09"
-  },
-  {
-    "date": "2026-11-09",
-    "category": "超音波",
-    "importance": "中",
-    "headline": "日本産婦人科乳腺医学会から乳房超音波検査に関する各種講習会のご案内",
-    "summary": "一般社団法人日本産婦人科乳腺医学会より、乳房超音波検査に関する各種講習会についてご案内申し上げます。",
-    "why": "",
-    "source": "日本乳癌学会",
-    "url": "https://www.jbcs.gr.jp/modules/info/index.php?content_id=315",
     "track": "general",
     "summary_tried": "2026-11-09"
   }

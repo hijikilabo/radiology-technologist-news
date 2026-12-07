@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-07T09:44+09:00",
-  "added": 7,
+  "checked_at": "2026-12-07T13:23+09:00",
+  "added": 2,
   "total": 200,
   "sources": {
     "医療機能評価機構": {
@@ -23,11 +23,11 @@
     },
     "日本核医学会": {
       "listed": 10,
-      "picked": 3,
+      "picked": 4,
       "last_ok": "2026-12-07"
     },
     "厚生労働省": {
-      "listed": 120,
+      "listed": 126,
       "picked": 1,
       "last_ok": "2026-12-07"
     },
@@ -59,7 +59,7 @@
     "愛媛県診療放射線技師会": {
       "listed": 0,
       "picked": 0,
-      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1796604140\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1796604140\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
+      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1796617310\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1796617310\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
       "last_ok": "2026-11-28",
       "failing_since": "2026-11-28",
       "failing_days": 10,
@@ -172,10 +172,12 @@
       "last_ok": "2026-12-07"
     },
     "日本放射線技術学会雑誌": {
-      "error": "RSS: HTTP Error 502: Bad Gateway; 目次: HTTP Error 502: Bad Gateway",
-      "last_ok": "2026-12-07",
-      "failing_since": "2026-12-07",
-      "failing_days": 1
+      "feed_entries": 4,
+      "rss_items": 4,
+      "contents_items": 4,
+      "listed": 4,
+      "added": 0,
+      "last_ok": "2026-12-07"
     },
     "日本消化器がん検診学会雑誌": {
       "feed_entries": 0,
@@ -202,28 +204,36 @@
       "last_ok": "2026-12-07"
     },
     "医学物理": {
-      "error": "RSS: HTTP Error 502: Bad Gateway; 目次: HTTP Error 502: Bad Gateway",
-      "last_ok": "2026-12-07",
-      "failing_since": "2026-12-07",
-      "failing_days": 1
+      "feed_entries": 0,
+      "rss_items": 0,
+      "contents_items": 7,
+      "listed": 7,
+      "added": 0,
+      "last_ok": "2026-12-07"
     },
     "核医学": {
-      "error": "RSS: HTTP Error 502: Bad Gateway; 目次: HTTP Error 502: Bad Gateway",
-      "last_ok": "2026-12-07",
-      "failing_since": "2026-12-07",
-      "failing_days": 1
+      "feed_entries": 0,
+      "rss_items": 0,
+      "contents_items": 10,
+      "listed": 10,
+      "added": 0,
+      "last_ok": "2026-12-07"
     },
     "医用画像情報学会雑誌": {
-      "error": "RSS: HTTP Error 502: Bad Gateway; 目次: HTTP Error 502: Bad Gateway",
-      "last_ok": "2026-12-07",
-      "failing_since": "2026-12-07",
-      "failing_days": 1
+      "feed_entries": 0,
+      "rss_items": 0,
+      "contents_items": 5,
+      "listed": 5,
+      "added": 0,
+      "last_ok": "2026-12-07"
     },
     "Medical Imaging Technology": {
-      "error": "RSS: HTTP Error 502: Bad Gateway; 目次: HTTP Error 502: Bad Gateway",
-      "last_ok": "2026-12-07",
-      "failing_since": "2026-12-07",
-      "failing_days": 1
+      "feed_entries": 12,
+      "rss_items": 11,
+      "contents_items": 11,
+      "listed": 11,
+      "added": 0,
+      "last_ok": "2026-12-07"
     },
     "日本インターベンショナルラジオロジー学会雑誌": {
       "feed_entries": 0,
@@ -242,8 +252,8 @@
       "last_ok": "2026-12-07"
     },
     "要約": {
-      "tried": 4,
-      "filled": 3,
+      "tried": 1,
+      "filled": 1,
       "remaining": 0
     },
     "香川県技師会の予定表": {
