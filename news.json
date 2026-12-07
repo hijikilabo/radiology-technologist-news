@@ -1,6 +1,54 @@
 [
   {
     "date": "2026-12-07",
+    "category": "教育",
+    "importance": "中",
+    "headline": "「第19回治療部会」開催のお知らせ",
+    "summary": "",
+    "why": "",
+    "source": "香川県診療放射線技師会",
+    "url": "https://kagawart.jp/article/data.php?nid=514",
+    "track": "official",
+    "summary_tried": "2026-12-08"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "核医学",
+    "importance": "中",
+    "headline": "第57回 核医学研究会（冬季夢工房）",
+    "summary": "",
+    "why": "",
+    "source": "日本放射線技術学会 中国・四国支部",
+    "url": "https://jsrt-chushi.jp/?p=6341",
+    "track": "official",
+    "summary_tried": "2026-12-08"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "安全管理",
+    "importance": "中",
+    "headline": "第10回MR医療安全セミナー",
+    "summary": "",
+    "why": "",
+    "source": "日本放射線技術学会 中国・四国支部",
+    "url": "https://jsrt-chushi.jp/?p=6336",
+    "track": "general",
+    "summary_tried": "2026-12-08"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "超音波",
+    "importance": "中",
+    "headline": "「超音波診断講習会（乳腺）」現地参加登録の開始について",
+    "summary": "「超音波診断講習会（乳腺）」現地参加登録を開始いたしました。現地参加申込は2027年2月15日（月）23：59…",
+    "why": "",
+    "source": "日本超音波医学会",
+    "url": "https://www.jsum.or.jp/members/news/20261207/?utm_source=rss&utm_medium=rss&utm_campaign=20261207",
+    "track": "general",
+    "summary_tried": "2026-12-08"
+  },
+  {
+    "date": "2026-12-07",
     "category": "その他",
     "importance": "中",
     "headline": "ホームページメンテナンスのお知らせ（2026年12月9日 10:00）",
@@ -2355,53 +2403,5 @@
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TVlgzRms2Nnl2QjlkckVlWFNmOVZfTGlibTJJclluYWYwTjk3RV9wbUVNMHk0WDFDN1RiQkpxRTRyM1lXNmhEbWI2Y0Z4NHhsTlFPZk9OX3NRUXEtNnFLR3FzQ0pJOTA?oc=5",
     "track": "general",
     "summary_tried": "2026-11-10"
-  },
-  {
-    "date": "2026-11-10",
-    "category": "MRI",
-    "importance": "中",
-    "headline": "第30回MR実践・先端講座開催のお知らせ",
-    "summary": "磁気共鳴医学では高度な技術が目白押しの状況です。MRI従事者はこれらを臨床に順次導入し、撮像を円滑に遂行するための知識・技術・経験が求められています。",
-    "why": "",
-    "source": "日本磁気共鳴専門技術者認定機構",
-    "url": "https://www.jsmrm.jp/modules/meeting/index.php?content_id=5",
-    "track": "general",
-    "summary_tried": "2026-11-10"
-  },
-  {
-    "date": "2026-11-09",
-    "category": "安全管理",
-    "importance": "高",
-    "headline": "造影剤の限定出荷（他社品の影響）：イオヘキソール300注20mL「F」(イオヘキソール)",
-    "summary": "",
-    "why": "自施設で使っている薬剤か確認し、代替品や検査予定への影響を把握しておきましょう。",
-    "source": "厚生労働省(医薬品供給状況)",
-    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/kouhatu-iyaku/04_00003.html#7219415A9090-限定出荷（他社品の影響）",
-    "track": "official",
-    "summary_tried": "2026-11-10"
-  },
-  {
-    "date": "2026-11-09",
-    "category": "安全管理",
-    "importance": "高",
-    "headline": "造影剤の限定出荷（他社品の影響）：イオヘキソール350注20mL「F」(イオヘキソール)",
-    "summary": "",
-    "why": "自施設で使っている薬剤か確認し、代替品や検査予定への影響を把握しておきましょう。",
-    "source": "厚生労働省(医薬品供給状況)",
-    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/kouhatu-iyaku/04_00003.html#7219415H3082-限定出荷（他社品の影響）",
-    "track": "official",
-    "summary_tried": "2026-11-10"
-  },
-  {
-    "date": "2026-11-09",
-    "category": "超音波",
-    "importance": "中",
-    "headline": "「超音波診断講習会（総合）」現地参加登録のご案内",
-    "summary": "「超音波診断講習会（総合）」現地参加登録を開始いたしました。現地参加申込は2027年1月18日（月）23：59…",
-    "why": "",
-    "source": "日本超音波医学会",
-    "url": "https://www.jsum.or.jp/members/news/20261109/?utm_source=rss&utm_medium=rss&utm_campaign=20261109",
-    "track": "general",
-    "summary_tried": "2026-11-09"
   }
 ]

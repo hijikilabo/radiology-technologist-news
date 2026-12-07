@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-11-10",
+  "category": "MRI",
+  "importance": "中",
+  "headline": "第30回MR実践・先端講座開催のお知らせ",
+  "summary": "磁気共鳴医学では高度な技術が目白押しの状況です。MRI従事者はこれらを臨床に順次導入し、撮像を円滑に遂行するための知識・技術・経験が求められています。",
+  "why": "",
+  "source": "日本磁気共鳴専門技術者認定機構",
+  "url": "https://www.jsmrm.jp/modules/meeting/index.php?content_id=5",
+  "track": "general",
+  "summary_tried": "2026-11-10"
+ },
+ {
   "date": "2026-11-09",
   "category": "マンモグラフィ",
   "importance": "中",
@@ -32,6 +44,42 @@
   "why": "",
   "source": "日本乳癌学会",
   "url": "https://www.jbcs.gr.jp/modules/info/index.php?content_id=315",
+  "track": "general",
+  "summary_tried": "2026-11-09"
+ },
+ {
+  "date": "2026-11-09",
+  "category": "安全管理",
+  "importance": "高",
+  "headline": "造影剤の限定出荷（他社品の影響）：イオヘキソール300注20mL「F」(イオヘキソール)",
+  "summary": "",
+  "why": "自施設で使っている薬剤か確認し、代替品や検査予定への影響を把握しておきましょう。",
+  "source": "厚生労働省(医薬品供給状況)",
+  "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/kouhatu-iyaku/04_00003.html#7219415A9090-限定出荷（他社品の影響）",
+  "track": "official",
+  "summary_tried": "2026-11-10"
+ },
+ {
+  "date": "2026-11-09",
+  "category": "安全管理",
+  "importance": "高",
+  "headline": "造影剤の限定出荷（他社品の影響）：イオヘキソール350注20mL「F」(イオヘキソール)",
+  "summary": "",
+  "why": "自施設で使っている薬剤か確認し、代替品や検査予定への影響を把握しておきましょう。",
+  "source": "厚生労働省(医薬品供給状況)",
+  "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/kouhatu-iyaku/04_00003.html#7219415H3082-限定出荷（他社品の影響）",
+  "track": "official",
+  "summary_tried": "2026-11-10"
+ },
+ {
+  "date": "2026-11-09",
+  "category": "超音波",
+  "importance": "中",
+  "headline": "「超音波診断講習会（総合）」現地参加登録のご案内",
+  "summary": "「超音波診断講習会（総合）」現地参加登録を開始いたしました。現地参加申込は2027年1月18日（月）23：59…",
+  "why": "",
+  "source": "日本超音波医学会",
+  "url": "https://www.jsum.or.jp/members/news/20261109/?utm_source=rss&utm_medium=rss&utm_campaign=20261109",
   "track": "general",
   "summary_tried": "2026-11-09"
  },
