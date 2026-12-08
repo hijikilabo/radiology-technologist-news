@@ -1,6 +1,18 @@
 [
   {
     "date": "2026-12-08",
+    "category": "学術",
+    "importance": "低",
+    "headline": "宮内洋輔 診療放射線技師が日本放射線技術学会中部支部の「奨励賞」を受賞しました - 静岡がんセンター",
+    "summary": "画像診断室の宮内洋輔診療放射線技師が、11月28日から29日に開催された日本放射線技術学会中部支部の第18回中部放射線医療技術学術大会で「奨励賞」を受賞しました。この賞は、卒後15年未満で研究内容が優秀なものに対して贈られるものです。",
+    "why": "",
+    "source": "静岡がんセンター",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tdXRFUVMycWtLUXMyeDhKWmVkZFY1ZW14NGc2WDJLT2d1MXZ1aXlBaVRLNnBsY1dvSHpSQTN4RWlEcWRhNTFiMVNlc0Z6LVh0eURMR2FIRndzNnNFdWgxbk9RNHFtSGZqYnNERU9qSnVaV0Fv?oc=5",
+    "track": "official",
+    "summary_tried": "2026-12-08"
+  },
+  {
+    "date": "2026-12-08",
     "category": "その他",
     "importance": "低",
     "headline": "訓練で搬送患者の放射線量を測定する放射線技師（中央）ら - ［福岡県］原子力災害想定し 医師らが手順確認 久留米大病院 - 写真・画像(1/1) - 西日本新聞me",
@@ -2389,18 +2401,6 @@
     "why": "",
     "source": "日本放射線技術学会",
     "url": "https://www.jsrt.or.jp/data/news/70637/",
-    "track": "general",
-    "summary_tried": "2026-11-10"
-  },
-  {
-    "date": "2026-11-10",
-    "category": "その他",
-    "importance": "中",
-    "headline": "2027年度役員（理事・監事）立候補申請について",
-    "summary": "本会の現役員は、2027年度定時代議員会（第66回総会、横浜市）をもって任期満了となります。 つきましては、次期役員に立候補なさいます先生におかれましては、下記の要領にてご申請くださいますようお願い申し上げます。",
-    "why": "",
-    "source": "日本消化器がん検診学会",
-    "url": "https://www.jsgcs.or.jp/news/archives/1150",
     "track": "general",
     "summary_tried": "2026-11-10"
   }
