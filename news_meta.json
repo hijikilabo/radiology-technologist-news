@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-08T00:43+09:00",
-  "added": 5,
+  "checked_at": "2026-12-08T14:14+09:00",
+  "added": 2,
   "total": 200,
   "sources": {
     "医療機能評価機構": {
@@ -27,7 +27,7 @@
       "last_ok": "2026-12-08"
     },
     "厚生労働省": {
-      "listed": 137,
+      "listed": 148,
       "picked": 1,
       "last_ok": "2026-12-08"
     },
@@ -37,7 +37,7 @@
       "last_ok": "2026-12-08"
     },
     "日本磁気共鳴専門技術者認定機構": {
-      "listed": 79,
+      "listed": 80,
       "picked": 1,
       "last_ok": "2026-12-08"
     },
@@ -59,7 +59,7 @@
     "愛媛県診療放射線技師会": {
       "listed": 0,
       "picked": 0,
-      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1796658167\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1796658167\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
+      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1796706807\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1796706807\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
       "last_ok": "2026-11-28",
       "failing_since": "2026-11-28",
       "failing_days": 11,
@@ -137,7 +137,7 @@
     },
     "日本超音波検査学会": {
       "listed": 10,
-      "picked": 4,
+      "picked": 3,
       "last_ok": "2026-12-08"
     },
     "日本X線CT専門技師認定機構": {
@@ -252,8 +252,8 @@
       "last_ok": "2026-12-08"
     },
     "要約": {
-      "tried": 4,
-      "filled": 1,
+      "tried": 1,
+      "filled": 0,
       "remaining": 0
     },
     "香川県技師会の予定表": {
