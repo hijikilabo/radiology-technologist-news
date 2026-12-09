@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-09T17:23+09:00",
+ "checked_at": "2026-12-10T03:03+09:00",
  "items": [
   {
    "title": "第３回消化管部会",
@@ -142,6 +142,19 @@
    "apply_start": "2026-12-14",
    "apply_end": "2027-01-08",
    "place": "JART"
+  },
+  {
+   "title": "第3回MRI STEPUPセミナー開催のお知らせ",
+   "url": "https://plaza.umin.ac.jp/~JMRTS/dl/MRI Stepup3kai.pdf",
+   "kind": "JMRTS",
+   "status": "",
+   "event_start": "2027-01-27",
+   "event_end": "2027-01-27",
+   "apply_start": "",
+   "apply_end": "",
+   "place": "オンライン",
+   "category": "MRI",
+   "source": "日本磁気共鳴専門技術者認定機構"
   },
   {
    "title": "2026年度 マネジメント研修会（マネジメントラダーLv3）",

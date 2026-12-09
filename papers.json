@@ -1,6 +1,114 @@
 {
- "checked_at": "2026-12-09T16:47+09:00",
+ "checked_at": "2026-12-10T03:02+09:00",
  "items": [
+  {
+   "journal": "日本放射線技術学会雑誌",
+   "title": "高エネルギー電子線における平行平板形電離箱の相互校正を対象とした半自動化測定シートを用いたユーザビリティの評価",
+   "url": "https://doi.org/10.6009/jjrt.27-1667",
+   "published": "2026-12-10",
+   "authors": "西 航平, 津野 隼人, 牛川 多恵, 植松 瞭, 森本 奈穂, 藤井 武, 丸山 大樹, 太田 賢次, 鈴木 一生, ショウラー 恵, 後藤 太作",
+   "added": "2026-12-10",
+   "category": "その他"
+  },
+  {
+   "journal": "医学物理",
+   "title": "OARTは「患者利益」に届いているか―即時適応放射線治療の価値を，マージン・分割・マンパワーから考える―",
+   "url": "https://doi.org/10.11323/jjmp.46.2_43",
+   "published": "2026-12-10",
+   "authors": "阿部 幸太, 平島 英明, 恒田 雅人, 角谷 倫之",
+   "added": "2026-12-10",
+   "category": "放射線治療"
+  },
+  {
+   "journal": "医学物理",
+   "title": "MRリニアックの磁場下における標準計測法（AAPM TG-351の背景と線量計測における要点）",
+   "url": "https://doi.org/10.11323/jjmp.46.2_50",
+   "published": "2026-12-10",
+   "authors": "藤田 幸男",
+   "added": "2026-12-10",
+   "category": "放射線治療"
+  },
+  {
+   "journal": "医学物理",
+   "title": "早期肺がんに対する定位放射線治療における深層学習に基づく線量予測モデルの自動放射線治療計画への応用に関する研究",
+   "url": "https://doi.org/10.11323/jjmp.46.2_54",
+   "published": "2026-12-10",
+   "authors": "根本 光",
+   "added": "2026-12-10",
+   "category": "放射線治療"
+  },
+  {
+   "journal": "医学物理",
+   "title": "「CT値は不変」という思い込みに気づいた日―JohnsonのDual-energy CT総説から広がった，診断と治療をつなぐ医学物理―",
+   "url": "https://doi.org/10.11323/jjmp.46.2_62",
+   "published": "2026-12-10",
+   "authors": "大平 新吾",
+   "added": "2026-12-10",
+   "category": "CT"
+  },
+  {
+   "journal": "医学物理",
+   "title": "臨床画像の小さな疑問からLEPERTへ― 一つの疑問を育て続ける―",
+   "url": "https://doi.org/10.11323/jjmp.46.2_65",
+   "published": "2026-12-10",
+   "authors": "河原 大輔",
+   "added": "2026-12-10",
+   "category": "学術"
+  },
+  {
+   "journal": "医学物理",
+   "title": "3D-CRT, IMRT, VMAT",
+   "url": "https://doi.org/10.11323/jjmp.46.2_70",
+   "published": "2026-12-10",
+   "authors": "家子 義朗",
+   "added": "2026-12-10",
+   "category": "放射線治療"
+  },
+  {
+   "journal": "医学物理",
+   "title": "駒澤大学-Siemens Healthineers画像診断人材教育センターの概要―放射線治療と放射線画像診断の2大領域が結集する先端人材育成拠点―",
+   "url": "https://doi.org/10.11323/jjmp.46.2_74",
+   "published": "2026-12-10",
+   "authors": "志村 一男, 遠山 尚紀, 金子 順一, 名古 安伸, 藤田 幸男, 中島 祐二朗",
+   "added": "2026-12-10",
+   "category": "放射線治療"
+  },
+  {
+   "journal": "医学物理",
+   "title": "学会誌『医学物理』の誌面に関する会員アンケート結果のご報告",
+   "url": "https://doi.org/10.11323/jjmp.46.2_77",
+   "published": "2026-12-10",
+   "authors": "日本医学物理学会編集委員会",
+   "added": "2026-12-10",
+   "category": "学術"
+  },
+  {
+   "journal": "医学物理",
+   "title": "AOCMP2026参加報告",
+   "url": "https://doi.org/10.11323/jjmp.46.2_80",
+   "published": "2026-12-10",
+   "authors": "岸 美里",
+   "added": "2026-12-10",
+   "category": "学術"
+  },
+  {
+   "journal": "医学物理",
+   "title": "AOCMP2026への参加を通じて広がった交流",
+   "url": "https://doi.org/10.11323/jjmp.46.2_83",
+   "published": "2026-12-10",
+   "authors": "石原 翔太",
+   "added": "2026-12-10",
+   "category": "学術"
+  },
+  {
+   "journal": "医学物理",
+   "title": "AOCMP2026参加報告",
+   "url": "https://doi.org/10.11323/jjmp.46.2_85",
+   "published": "2026-12-10",
+   "authors": "髙橋 なづき",
+   "added": "2026-12-10",
+   "category": "学術"
+  },
   {
    "journal": "日本放射線技術学会雑誌",
    "title": "鼻領域における熱可塑性エラストマー製ボーラスの密着性の比較評価",
