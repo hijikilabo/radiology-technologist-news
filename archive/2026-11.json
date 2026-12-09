@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-11-11",
+  "category": "安全管理",
+  "importance": "中",
+  "headline": "【報告】メールマガジン配信サービスにおける不正アクセス調査完了および本会会員情報の安全確認について - 日本診療放射線技師会",
+  "summary": "メールマガジン配信サービスの不正アクセス調査が完了し、会員情報の安全が確認されました。再開に向けた準備も進行中です。",
+  "why": "",
+  "source": "日本診療放射線技師会",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBISmt2ejFiY1BBbWpQM3ZyM3Y0TjMtWXU5VVNWaERxSENVRFRNRDFtV2ZwZXNJTzAtN28zNWZuNFVwbG1ienRIclpUTnI3X3ZFeFRF?oc=5",
+  "track": "official",
+  "summary_tried": "2026-11-11"
+ },
+ {
+  "date": "2026-11-11",
+  "category": "CT",
+  "importance": "低",
+  "headline": "沖縄発のCdTe半導体技術、生産体制を世界規模へ ーSiemens HealthineersがドイツにフォトンカウンティングCT向け新工場を開設ー | シーメンスヘルスケア株式会社 - Digital PR Platform",
+  "summary": "",
+  "why": "",
+  "source": "Digital PR Platform",
+  "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9RQ3ZQS3NWUDdIcl9TdnYxbUhiYWZyMXgtakk5ejgwUFg0RnVhTlhGc2ROUkprRVkzdXNpbXhiYkozMzg?oc=5",
+  "track": "general",
+  "summary_tried": "2026-11-11"
+ },
+ {
   "date": "2026-11-10",
   "category": "MRI",
   "importance": "中",
@@ -32,6 +56,78 @@
   "why": "",
   "source": "日本消化器がん検診学会",
   "url": "https://www.jsgcs.or.jp/news/archives/1150",
+  "track": "general",
+  "summary_tried": "2026-11-10"
+ },
+ {
+  "date": "2026-11-10",
+  "category": "学術",
+  "importance": "中",
+  "headline": "第83回日本放射線技術学会総会学術大会 - 日本放射線技術学会",
+  "summary": "",
+  "why": "",
+  "source": "日本放射線技術学会",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SMWFMVnlWdUpzZWNtNGpLbmRHT2hmQ25hNWlGOUtDeUNLM2hnQ3RtYUVsMkVaMHhuVVVxYzJDNmhkNEM0QmNTUGRIVlFsM3N4ckZsdFo0TEdSWjZ4a2lTN1pJcw?oc=5",
+  "track": "general",
+  "summary_tried": "2026-11-11"
+ },
+ {
+  "date": "2026-11-10",
+  "category": "放射線治療",
+  "importance": "中",
+  "headline": "第39回学術大会教育講演シラバスを【会員専用ページ】に掲載いたしました。",
+  "summary": "",
+  "why": "",
+  "source": "日本放射線腫瘍学会",
+  "url": "https://www.jastro.or.jp/member/study_materials/education_slide.php",
+  "track": "general",
+  "summary_tried": "2026-11-11"
+ },
+ {
+  "date": "2026-11-10",
+  "category": "検診",
+  "importance": "低",
+  "headline": "11/17（火）13時～ セミナー開催｜ 有効性評価に基づく肺がん検診ガイドライン ～低線量CT肺がん検診《運用実践編》～ - ニコニコニュース",
+  "summary": "",
+  "why": "",
+  "source": "ニコニコニュース",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sTkRyeTVxMGtLMlBLQmNQZXpPWkFtMno2UVpaUlM0SlpCSUNYbXdtNGxVS01RbkoxVG1VRy16M3VzNGJrdmRKLXRENV9URTRzT29vWVRkeFFHcGx3NTlraUk5WmtKbS1SaWFfWmxUamVYaFNLbmc?oc=5",
+  "track": "general",
+  "summary_tried": "2026-11-11"
+ },
+ {
+  "date": "2026-11-10",
+  "category": "学術",
+  "importance": "中",
+  "headline": "脳神経領域のステートメントの一部を変更しました。 - 日本医学放射線学会",
+  "summary": "脳神経領域の下記項目について，ステートメントの一部を次のとおり変更しました。 ・BQ：二次性頭痛の診断に有用な画像検査は何か？（動脈解離） ステートメント：動脈解離が疑われ，迅速な脳血管評価が必要な場合は，単純CTと同時 […]…",
+  "why": "",
+  "source": "日本医学放射線学会",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3elpjTEJVdFZ4dFZycU82TlZ4T2FCX0tyM2dGV2dTbEphQUQ5bTFrNk9EYlE2UlNDRmxPeG0wMDhPQUFlUW92QWFMUTRuNWc?oc=5",
+  "track": "general",
+  "summary_tried": "2026-11-11"
+ },
+ {
+  "date": "2026-11-10",
+  "category": "安全管理",
+  "importance": "低",
+  "headline": "EIZO、高まる遠隔読影・品質管理ニーズに応え、医用画像表示モニターのラインナップを拡充 - メディカルwatch",
+  "summary": "EIZO株式会社（本社：石川県白山市、代表取締役社長 恵比寿正樹氏）は、医用画像表示モニターの新製品として、24.1型の「RadiForce MX247W」を2026年12月24日に、27型の「RadiForce MX277W」を2027年4月19日に発売する。",
+  "why": "",
+  "source": "メディカルwatch",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jY3Q0eGQwbGN1RWltYVlzeDAtS3NMQzh2X3YtOUxYS1d3c0o3Z0t2VEE5XzViWWVqdFBQX1E0NnhnZVIxcFlaVHNKZUdhdlBBdnc?oc=5",
+  "track": "general",
+  "summary_tried": "2026-11-11"
+ },
+ {
+  "date": "2026-11-10",
+  "category": "学術",
+  "importance": "中",
+  "headline": "［お知らせ］本学会と交流のある海外の学術団体が開催する 定期国際研究集会への派遣会員募集要項（台湾）",
+  "summary": "",
+  "why": "",
+  "source": "日本放射線技術学会",
+  "url": "https://www.jsrt.or.jp/data/news/70637/",
   "track": "general",
   "summary_tried": "2026-11-10"
  },
