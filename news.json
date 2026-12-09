@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-09",
+    "category": "教育",
+    "importance": "中",
+    "headline": "［案内板］日本医学物理士会「2026年度医学物理士セミナー③臨床試験と医学物理士との関わり」",
+    "summary": "日本医学物理士会では「 2026年度医学物理士セミナー③臨床試験と医学物理士との関わり」を下記のとおり開催いたします。 日々の診療で当たり前に使っている線量や分割回数・・・その一つひとつの裏には、多くの患者さんと医療者が関わった臨床試験があります。",
+    "why": "",
+    "source": "日本放射線技術学会",
+    "url": "https://www.jsrt.or.jp/data/news/70934/",
+    "track": "general",
+    "summary_tried": "2026-12-09"
+  },
+  {
+    "date": "2026-12-09",
+    "category": "教育",
+    "importance": "中",
+    "headline": "第66回総会時第8回医師研修会プログラムのご案内",
+    "summary": "第66回総会時 の第8回医師研修会は「オンデマンド配信」で開催いたします。 ご周知のとおり, 総合認定医の新規・更新 では、 本学会医師研修会（本部主催もしくは支部主催）の10単位取得が必修 となっておりますので奮ってご参加いただきますようお願い申し上げます。",
+    "why": "",
+    "source": "日本消化器がん検診学会",
+    "url": "https://www.jsgcs.or.jp/news/archives/1161",
+    "track": "general",
+    "summary_tried": "2026-12-09"
+  },
+  {
+    "date": "2026-11-10",
+    "category": "マンモグラフィ",
+    "importance": "中",
+    "headline": "乳房構成判定アトラスを公開しました。",
+    "summary": "",
+    "why": "",
+    "source": "日本乳癌検診学会",
+    "url": "https://www.jabcs.jp/pdf/breast_composition_judgment_atlas2026.pdf#d20261110",
+    "track": "general",
+    "summary_tried": "2026-12-09"
+  },
+  {
     "date": "2026-12-08",
     "category": "AI",
     "importance": "低",
@@ -2366,42 +2402,6 @@
     "source": "日本消化器がん検診学会",
     "url": "https://www.jsgcs.or.jp/news/archives/1149",
     "track": "general",
-    "summary_tried": "2026-11-12"
-  },
-  {
-    "date": "2026-11-11",
-    "category": "教育",
-    "importance": "中",
-    "headline": "2026年度　中国・四国支部リサーチセミナー（後期）",
-    "summary": "",
-    "why": "",
-    "source": "日本放射線技術学会 中国・四国支部",
-    "url": "https://jsrt-chushi.jp/?p=6322",
-    "track": "general",
-    "summary_tried": "2026-11-12"
-  },
-  {
-    "date": "2026-11-11",
-    "category": "教育",
-    "importance": "中",
-    "headline": "第28回 画像処理・表計算研修セミナー",
-    "summary": "",
-    "why": "",
-    "source": "日本放射線技術学会 中国・四国支部",
-    "url": "https://jsrt-chushi.jp/?p=6318",
-    "track": "general",
-    "summary_tried": "2026-11-12"
-  },
-  {
-    "date": "2026-11-11",
-    "category": "その他",
-    "importance": "中",
-    "headline": "令和8年度年次大会 第37回「高橋信次記念講演・古賀佑彦シンポジウム」のご案内 - 日本診療放射線技師会",
-    "summary": "医療放射線従事者向けの講演会「高橋信次記念講演・古賀佑彦シンポジウム」を開催します。放射線安全の基本を学ぶ貴重な機会です。",
-    "why": "",
-    "source": "日本診療放射線技師会",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KcU5mVm5ZWnZoN3M4WmJFV3MzNXFnNHdTV2Jyd0lKbk5mbVJGVnBvMFBVTm9wNlhKTnBSdDA5WGNrenp3Z1FwZXlMY3lUWFZGQkxDcg?oc=5",
-    "track": "official",
     "summary_tried": "2026-11-12"
   }
 ]
