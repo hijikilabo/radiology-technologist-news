@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-08",
+    "category": "AI",
+    "importance": "低",
+    "headline": "AIの画像読影、エビデンス構築へ「予算確保を」　　規制改革WGで意見 - MEDIFAX web",
+    "summary": "政府の規制改革推進会議「医療・介護等ワーキング・グループ（WG）」は8日、がん検診における二重読影の見直しについて関係者からヒアリングした。医師1人とAIを組み合わせた読影体制の実現に向け、エビデン…",
+    "why": "",
+    "source": "MEDIFAX web",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5WSWEyV2pTbFhlSEUxUDFSN1ZvZGlnNVNMYmlMWVpWNmRzd1pDVi1CSm9FZlFqWFdlNmpNbDR3ZjI2ZzkzQWQ0ZtIBTkFVX3lxTFBwY3BvVTd1eDFsNW1DeGhrRmpmSURYZ0VRNEFzYTdkZ2x0N0JfeXlOOWt5N1NrSlEtLV9WSTAyVTdtUUZxOEgwMjRhMmxWUQ?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-09"
+  },
+  {
     "date": "2026-12-09",
     "category": "その他",
     "importance": "中",
@@ -2391,17 +2403,5 @@
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KcU5mVm5ZWnZoN3M4WmJFV3MzNXFnNHdTV2Jyd0lKbk5mbVJGVnBvMFBVTm9wNlhKTnBSdDA5WGNrenp3Z1FwZXlMY3lUWFZGQkxDcg?oc=5",
     "track": "official",
     "summary_tried": "2026-11-12"
-  },
-  {
-    "date": "2026-11-10",
-    "category": "マンモグラフィ",
-    "importance": "中",
-    "headline": "乳房構成判定アトラスを公開しました。",
-    "summary": "",
-    "why": "",
-    "source": "日本乳癌検診学会",
-    "url": "https://www.jabcs.jp/pdf/breast_composition_judgment_atlas2026.pdf#d20261110",
-    "track": "general",
-    "summary_tried": "2026-11-11"
   }
 ]
