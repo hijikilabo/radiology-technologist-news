@@ -72,6 +72,54 @@
   "summary_tried": "2026-11-13"
  },
  {
+  "date": "2026-11-13",
+  "category": "職能",
+  "importance": "中",
+  "headline": "【重要】「JARTIS」および告示研修等のオンライン受講(etudes)の完全復旧について (PHP脆弱性対応) - 日本診療放射線技師会",
+  "summary": "JARTISが完全復旧いたしました。オンライン受講や会員サービスが通常どおり利用可能となりました。",
+  "why": "業務範囲の拡大に伴う告示研修です。未受講なら日程と申込方法を確認しておきましょう。",
+  "source": "日本診療放射線技師会",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15Q0I5ZnhHcXR2dlV3OGtZRDJWYnhtVVdxZnlxXzRyMXBRRlNZdWZhQTMweFc3bVJTNzBabmdsY1dMdUF4YVJsWjVKclZzc3ZZV1pn?oc=5",
+  "track": "official",
+  "summary_tried": "2026-11-14"
+ },
+ {
+  "date": "2026-11-13",
+  "category": "マンモグラフィ",
+  "importance": "低",
+  "headline": "痛くない乳がん検査があるって知っていた？　50代ライターが無痛MRI乳がん検診を体験！ - ｄメニューニュース",
+  "summary": "痛くない、被ばくしない、今注目されている新しい乳がん検診って？ 年齢とともに気になってくる女性のが…",
+  "why": "",
+  "source": "ｄメニューニュース",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZTk3ejVRM0I3U2IwVDlIakNQSEx2STJfVmQyUl8wSFR2Y3Q1blRnclZsMkNkeS1iM3NNc2JvTmdUa2M3a3BBcWdOcmlxOU9EbnVqYnZRZ0JfMEYyVGROVnAzMnZEZ29JQTVkbjR6VHF1OW5rTy12cFR4elYwdnhPd01B0gGHAUFVX3lxTE9Hb3hEOF9DTGFIWEhqWUlxQnlJX2xFbm9xUGk0RWNVUDhKWl9rbTRTNVdMN1c2a1IzVmE1SWp4TllLb2JJTjhKc3lTLVJvM1Y4NXhnRmdoOWxqMzlFTzRyc2xkamxnT0FKX05uNHJjWTc3ZFd1SE9Pcmt4NkRBb3NZS3BtUzlNSQ?oc=5",
+  "track": "general",
+  "summary_tried": "2026-11-14"
+ },
+ {
+  "date": "2026-11-13",
+  "category": "その他",
+  "importance": "低",
+  "headline": "【記者解説】沖縄北部のがん医療どう守る？ 放射線装置の見送り 丁寧な説明必要 - 琉球新報デジタル",
+  "summary": "2028年度開院の公立沖縄北部医療センターで、放射線装置の導入見送りが13日までに決まった。住民らへの丁寧な説明が求められる。",
+  "why": "",
+  "source": "琉球新報デジタル",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mSS1EdzY4RnRmMG9zZjJhbDlEWGlZbnRlNTRCbnk3b0JiUk50dnAyOVNQRThWNWFSUExXbUtxRi11ZUJ0SGpPN1kwQnAxdmdWRzNHRGxpbnVtd0x6R09uNQ?oc=5",
+  "track": "general",
+  "summary_tried": "2026-11-14"
+ },
+ {
+  "date": "2026-11-13",
+  "category": "その他",
+  "importance": "中",
+  "headline": "【事務局のメールシステムの障害に関するお知らせ】",
+  "summary": "現在、Microsoft 365のシステム障害によりOutlookが使用できず、メールでのお問い合わせへの確認および対応ができない状況となっております。 復旧次第、順次ご対応いたします。",
+  "why": "",
+  "source": "日本放射線技術学会",
+  "url": "https://www.jsrt.or.jp/data/news/70675/",
+  "track": "general",
+  "summary_tried": "2026-11-13"
+ },
+ {
   "date": "2026-11-12",
   "category": "安全管理",
   "importance": "中",
