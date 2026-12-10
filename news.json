@@ -1,6 +1,52 @@
 [
   {
     "date": "2026-12-10",
+    "category": "制度",
+    "importance": "高",
+    "headline": "【厚生労働省】医薬品の適応外使用に係る保険診療上の取扱いについて",
+    "summary": "厚生労働省保険局医療課長および保険局歯科医療管理官から上記の通知が各地方厚生局に出され、各地方厚生局で公開されております。",
+    "why": "算定要件や点数の変更点を押さえておきましょう。担当する検査の算定に関わることがあります。",
+    "source": "日本医学放射線学会",
+    "url": "https://www.radiology.jp/member_info/relation/20261209_02.html",
+    "track": "official",
+    "summary_tried": "2026-12-10"
+  },
+  {
+    "date": "2026-12-10",
+    "category": "安全管理",
+    "importance": "高",
+    "headline": "医療機器の回収(クラスII)：(1)アチーバ 3.0T TX (2)フィリップス3.0T 超電導磁気共鳴イメージング装置 (3)フィリップス Elition 3.0T (4)フィリップス Ambition 1.5T(超電導磁石式全身用MR装置)",
+    "summary": "株式会社フィリップス・ジャパン",
+    "why": "自施設に該当する機器・薬剤がないか確認しておきましょう。",
+    "source": "PMDA",
+    "url": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13081",
+    "track": "official"
+  },
+  {
+    "date": "2026-12-10",
+    "category": "安全管理",
+    "importance": "高",
+    "headline": "医療機器の回収(クラスII)：セントリシティ・ユニバーサル・ビューワ(汎用画像診断装置ワークステーション)",
+    "summary": "GEヘルスケア・ジャパン株式会社",
+    "why": "自施設に該当する機器・薬剤がないか確認しておきましょう。",
+    "source": "PMDA",
+    "url": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13080",
+    "track": "official"
+  },
+  {
+    "date": "2026-12-10",
+    "category": "核医学",
+    "importance": "低",
+    "headline": "大阪府内3施設のみ、前立腺がんの「68Ga -PSMA PET/CT」を阪和インテリジェント医療センターが開始｜Infoseekニュース - Infoseek",
+    "summary": "",
+    "why": "",
+    "source": "Infoseek",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OempmU0Y3VnVObFZ1WWNaTkZtZkpmZHMzQWZMd1ZISEYtSXZpZW83dmlTbXRsRUtGaW9NRTNnUEI4bWE4UTVIbm44eEVydDFjVTdqZkdzbGpSblRiX2pfQTlZazBDUDBYdW5QaUszVDJsdw?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-10"
+  },
+  {
+    "date": "2026-12-10",
     "category": "学術",
     "importance": "中",
     "headline": "［お知らせ］第83回総会学術大会（JRC2027）参加登録と参加区分について",
@@ -2353,54 +2399,6 @@
     "why": "",
     "source": "日本放射線技術学会",
     "url": "https://www.jsrt.or.jp/data/news/70675/",
-    "track": "general",
-    "summary_tried": "2026-11-13"
-  },
-  {
-    "date": "2026-11-13",
-    "category": "教育",
-    "importance": "中",
-    "headline": "【医用原子力技術研究振興財団】創立30周年記念公開講演会のご案内",
-    "summary": "詳細は下記リンクよりご確認ください。 https://www.antm.or.jp/activities/file/30th_anniversary_lecture.pdf…",
-    "why": "",
-    "source": "日本医学放射線学会",
-    "url": "https://www.radiology.jp/member_info/relation/20261113_01.html",
-    "track": "general",
-    "summary_tried": "2026-11-13"
-  },
-  {
-    "date": "2026-11-13",
-    "category": "マンモグラフィ",
-    "importance": "中",
-    "headline": "【重要・専門医面接試験受験者の皆様へ】11月14日WEB面接の開始時間・URLの確認について",
-    "summary": "2026年11月14日（土）に実施する専門医試験WEB面接について、受験者の皆様に開始時間およびURLをメールでご案内しておりますが、Outlook等のメールサービスにおける不具合の影響により、 一部の方においてメールが確認できない可能性があります。",
-    "why": "",
-    "source": "日本乳癌学会",
-    "url": "https://www.jbcs.gr.jp/modules/info/index.php?content_id=316",
-    "track": "general",
-    "summary_tried": "2026-11-13"
-  },
-  {
-    "date": "2026-11-13",
-    "category": "安全管理",
-    "importance": "高",
-    "headline": "【安全性情報】MRI検査時の植込み機器の確認不足に、再び注意喚起――医療安全情報No.239」",
-    "summary": "2026年10月15日、日本医療機能評価機構が医療安全情報No.239「患者の体内に植込まれた医療機器等の不十分な確認（第2報）」を公表しました。",
-    "why": "自施設に該当する機器・薬剤がないか確認しておきましょう。",
-    "source": "MRIfan.net",
-    "url": "https://mrifan.net/safety/23283",
-    "track": "official",
-    "summary_tried": "2026-11-13"
-  },
-  {
-    "date": "2026-11-13",
-    "category": "AI",
-    "importance": "低",
-    "headline": "医療AI推進機構、北米放射線学会（RSNA 2026）に3年連続出展 - PR TIMES",
-    "summary": "医療AI推進機構株式会社のプレスリリース（2026年11月13日 08時00分）医療AI推進機構、北米放射線学会（RSNA 2026）に3年連続出展…",
-    "why": "",
-    "source": "PR TIMES",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iNlB1OWhvUzVWS2RlWENtSklLN0Q4eFd4RDFMb3VabDZPVEMtYVFNV3l4cE1MOFZXVm5fVjN3T01lQkJuNHcyTXNEcDlzNjVIbk4yVkdKU1lNSUFDNmpSQUV4Y0F5aER3b2c?oc=5",
     "track": "general",
     "summary_tried": "2026-11-13"
   }
