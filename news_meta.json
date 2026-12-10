@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-10T03:03+09:00",
-  "added": 5,
+  "checked_at": "2026-12-10T15:22+09:00",
+  "added": 12,
   "total": 200,
   "sources": {
     "医療機能評価機構": {
@@ -12,7 +12,7 @@
       "last_ok": "2026-12-10"
     },
     "日本放射線技術学会": {
-      "listed": 52,
+      "listed": 54,
       "picked": 5,
       "last_ok": "2026-12-10"
     },
@@ -27,7 +27,7 @@
       "last_ok": "2026-12-10"
     },
     "厚生労働省": {
-      "listed": 142,
+      "listed": 139,
       "picked": 1,
       "last_ok": "2026-12-10"
     },
@@ -59,7 +59,7 @@
     "愛媛県診療放射線技師会": {
       "listed": 0,
       "picked": 0,
-      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1796839326\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1796839326\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
+      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1796883591\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1796883591\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
       "last_ok": "2026-11-28",
       "failing_since": "2026-11-28",
       "failing_days": 13,
@@ -96,9 +96,10 @@
       "last_ok": "2026-12-10"
     },
     "日本IVR学会": {
-      "listed": 10,
-      "picked": 0,
-      "last_ok": "2026-12-10"
+      "error": "URLError: <urlopen error timed out>",
+      "last_ok": "2026-12-10",
+      "failing_since": "2026-12-10",
+      "failing_days": 1
     },
     "日本超音波医学会": {
       "listed": 10,
@@ -172,11 +173,11 @@
       "last_ok": "2026-12-10"
     },
     "日本放射線技術学会雑誌": {
-      "feed_entries": 4,
-      "rss_items": 4,
+      "feed_entries": 5,
+      "rss_items": 5,
       "contents_items": 5,
       "listed": 5,
-      "added": 1,
+      "added": 0,
       "last_ok": "2026-12-10"
     },
     "日本消化器がん検診学会雑誌": {
@@ -190,25 +191,27 @@
     "日本乳癌検診学会誌": {
       "feed_entries": 0,
       "rss_items": 0,
-      "contents_items": 29,
-      "listed": 29,
+      "listed": 0,
+      "warning": "目次: HTTP Error 502: Bad Gateway",
+      "empty_ok": true,
       "added": 0,
       "last_ok": "2026-12-10"
     },
     "日本磁気共鳴医学会雑誌": {
       "feed_entries": 0,
       "rss_items": 0,
-      "contents_items": 13,
-      "listed": 13,
+      "listed": 0,
+      "warning": "目次: HTTP Error 502: Bad Gateway",
+      "empty_ok": true,
       "added": 0,
       "last_ok": "2026-12-10"
     },
     "医学物理": {
-      "feed_entries": 0,
-      "rss_items": 0,
+      "feed_entries": 12,
+      "rss_items": 11,
       "contents_items": 11,
       "listed": 11,
-      "added": 11,
+      "added": 0,
       "last_ok": "2026-12-10"
     },
     "核医学": {
@@ -252,8 +255,8 @@
       "last_ok": "2026-12-10"
     },
     "要約": {
-      "tried": 2,
-      "filled": 0,
+      "tried": 8,
+      "filled": 5,
       "remaining": 0
     },
     "香川県技師会の予定表": {
@@ -273,7 +276,7 @@
       "last_ok": "2026-12-10"
     },
     "MR認定研究会・セミナー": {
-      "listed": 8,
+      "listed": 9,
       "last_ok": "2026-12-10"
     },
     "精中機構の講習会": {
@@ -281,8 +284,8 @@
       "last_ok": "2026-12-10"
     },
     "技師会の研修一覧": {
-      "listed": 28,
-      "upcoming": 26,
+      "listed": 29,
+      "upcoming": 27,
       "last_ok": "2026-12-10"
     },
     "香川県技師会のお知らせ(別枠)": {

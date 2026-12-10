@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-10T03:03+09:00",
+ "checked_at": "2026-12-10T15:22+09:00",
  "items": [
   {
    "title": "第３回消化管部会",
@@ -157,6 +157,19 @@
    "source": "日本磁気共鳴専門技術者認定機構"
   },
   {
+   "title": "第13回遠江MRI Conference開催のお知らせ",
+   "url": "https://plaza.umin.ac.jp/~JMRTS/dl/TMC13kai.pdf",
+   "kind": "JMRTS",
+   "status": "",
+   "event_start": "2027-01-30",
+   "event_end": "2027-01-30",
+   "apply_start": "",
+   "apply_end": "",
+   "place": "",
+   "category": "MRI",
+   "source": "日本磁気共鳴専門技術者認定機構"
+  },
+  {
    "title": "2026年度 マネジメント研修会（マネジメントラダーLv3）",
    "url": "https://www.jart.jp/seminar/2026年度-マネジメント研修会マネジメントラダーlv3",
    "kind": "生涯教育 マネジメントラダー",
@@ -184,7 +197,7 @@
    "title": "告示研修（実技研修）大阪府2027/02/13",
    "url": "https://www.jart.jp/seminar/告示研修実技研修大阪府2027/02/13",
    "kind": "告示研修",
-   "status": "申込み可",
+   "status": "申込み不可",
    "event_start": "2027-02-13",
    "event_end": "2027-02-13",
    "apply_start": "2026-12-08",
