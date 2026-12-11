@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-11T04:55+09:00",
-  "added": 3,
+  "checked_at": "2026-12-11T17:09+09:00",
+  "added": 11,
   "total": 200,
   "sources": {
     "医療機能評価機構": {
@@ -27,7 +27,7 @@
       "last_ok": "2026-12-11"
     },
     "厚生労働省": {
-      "listed": 140,
+      "listed": 132,
       "picked": 1,
       "last_ok": "2026-12-11"
     },
@@ -59,7 +59,7 @@
     "愛媛県診療放射線技師会": {
       "listed": 0,
       "picked": 0,
-      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1796932394\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1796932394\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
+      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1796976500\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1796976500\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
       "last_ok": "2026-11-28",
       "failing_since": "2026-11-28",
       "failing_days": 14,
@@ -96,14 +96,13 @@
       "last_ok": "2026-12-11"
     },
     "日本IVR学会": {
-      "error": "URLError: <urlopen error timed out>",
-      "last_ok": "2026-12-10",
-      "failing_since": "2026-12-11",
-      "failing_days": 1
+      "listed": 10,
+      "picked": 0,
+      "last_ok": "2026-12-11"
     },
     "日本超音波医学会": {
       "listed": 10,
-      "picked": 2,
+      "picked": 1,
       "last_ok": "2026-12-11"
     },
     "日本核医学技術学会": {
@@ -122,8 +121,8 @@
       "last_ok": "2026-12-11"
     },
     "日本CT検診学会": {
-      "listed": 341,
-      "picked": 1,
+      "listed": 342,
+      "picked": 2,
       "last_ok": "2026-12-11"
     },
     "日本放射線治療専門放射線技師認定機構": {
@@ -163,8 +162,8 @@
       "last_ok": "2026-12-11"
     },
     "PMDA回収クラスII": {
-      "listed": 35,
-      "picked": 7,
+      "listed": 36,
+      "picked": 8,
       "last_ok": "2026-12-11"
     },
     "造影剤の供給状況": {
@@ -253,8 +252,8 @@
       "last_ok": "2026-12-11"
     },
     "要約": {
-      "tried": 0,
-      "filled": 0,
+      "tried": 7,
+      "filled": 5,
       "remaining": 0
     },
     "香川県技師会の予定表": {
@@ -274,7 +273,7 @@
       "last_ok": "2026-12-11"
     },
     "MR認定研究会・セミナー": {
-      "listed": 9,
+      "listed": 10,
       "last_ok": "2026-12-11"
     },
     "精中機構の講習会": {
@@ -282,8 +281,8 @@
       "last_ok": "2026-12-11"
     },
     "技師会の研修一覧": {
-      "listed": 29,
-      "upcoming": 26,
+      "listed": 30,
+      "upcoming": 27,
       "last_ok": "2026-12-11"
     },
     "香川県技師会のお知らせ(別枠)": {
@@ -295,8 +294,8 @@
       "last_ok": "2026-12-11"
     },
     "メール通知": {
-      "result": "no-items",
-      "items": 0
+      "result": "not-configured",
+      "items": 1
     },
     "不調の通知": {
       "result": "no-items",

@@ -1,5 +1,77 @@
 [
  {
+  "date": "2026-11-16",
+  "category": "その他",
+  "importance": "中",
+  "headline": "アプリ版Kalib電子書籍サービス終了のお知らせ",
+  "summary": "従来のアプリ版Kalib電子書籍サービスは、 10月23日よりPHPの脆弱性に伴う緊急メンテナンスのためサービスを停止しておりましたが、サービス再開の目途が立たないことから、運営元である杏林舎により、サービスの終了が決定されました。",
+  "why": "",
+  "source": "日本消化器がん検診学会",
+  "url": "https://www.jsgcs.or.jp/news/archives/1153",
+  "track": "general",
+  "summary_tried": "2026-11-16"
+ },
+ {
+  "date": "2026-11-16",
+  "category": "教育",
+  "importance": "中",
+  "headline": "第83回日本放射線技術学会総会学術大会での企画案内",
+  "summary": "",
+  "why": "",
+  "source": "日本放射線技術学会 中国・四国支部",
+  "url": "https://jsrt-chushi.jp/?p=6324",
+  "track": "general",
+  "summary_tried": "2026-11-16"
+ },
+ {
+  "date": "2026-11-16",
+  "category": "放射線治療",
+  "importance": "中",
+  "headline": "用語略語集2026年版ver1.0を掲載いたしました。",
+  "summary": "放射線腫瘍学における、一般的に活用されている用語、略語の索引コーナーになります。 下記検索・絞り込み条件を設定して、対象の用語、略語をお調べいただくことが出来ます。",
+  "why": "",
+  "source": "日本放射線腫瘍学会",
+  "url": "https://www.jastro.or.jp/medicalpersonnel/glossary/",
+  "track": "general",
+  "summary_tried": "2026-11-16"
+ },
+ {
+  "date": "2026-11-16",
+  "category": "超音波",
+  "importance": "中",
+  "headline": "2027・2028年度代議員・役員改選に伴う立候補届の受付は終了しました．",
+  "summary": "",
+  "why": "",
+  "source": "日本超音波検査学会",
+  "url": "https://www.jss.org/news/society/n261116/",
+  "track": "general",
+  "summary_tried": "2026-11-16"
+ },
+ {
+  "date": "2026-11-16",
+  "category": "学術",
+  "importance": "低",
+  "headline": "医療健康科学部 志村・近藤研究室3年生の工島さんが第1回東京放射線医療技術学術大会でシンポジストとして登壇しました - 駒澤大学",
+  "summary": "第1回東京放射線医療技術学術大会（東京都診療放射線技師会、 日本放射線技術学会東京支部 合同主催）の学生シンポジウム「 これからの診療放射線技師に求められるスキルとは？ ―職能と学術の視点で考える― 」において、駒澤大学からは、医療健康科学部 志村・近藤研究室3年生の工島 理心さ…",
+  "why": "",
+  "source": "駒澤大学",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ocXhUR3QyYXRCc25zdXg5LXdqUHhqQ3ljYTBXQm9PWktIaXh5U2FnZkx4UFFKeUY0bU1naXZxMTIzYklGSWNYaWlrdU0yNnB2c1AwWEJ4S1F1VG8wUzVQaDNyNnJIY2Z0U29MVTUwdUw?oc=5",
+  "track": "general",
+  "summary_tried": "2026-11-16"
+ },
+ {
+  "date": "2026-11-15",
+  "category": "安全管理",
+  "importance": "中",
+  "headline": "【再掲】医療安全管理者養成研修の開催について【開催決定と募集の延長について】 - 日本診療放射線技師会",
+  "summary": "医療安全管理者養成研修の詳細と受講方法を紹介。必要な知識と実践能力を身につけ、医療の質向上を目指します。",
+  "why": "",
+  "source": "日本診療放射線技師会",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8yLXo2dlE5YWhRenh2VzVFaGpHLUdkVWdqX2d4TlJaLVphZWQ4clQtbi1oWWM4cWwtOENCTlAzTjJxOVRPaFc4dm1oMjcxd00?oc=5",
+  "track": "official",
+  "summary_tried": "2026-11-16"
+ },
+ {
   "date": "2026-11-13",
   "category": "その他",
   "importance": "低",
@@ -118,6 +190,30 @@
   "url": "https://www.jsrt.or.jp/data/news/70675/",
   "track": "general",
   "summary_tried": "2026-11-13"
+ },
+ {
+  "date": "2026-11-13",
+  "category": "マンモグラフィ",
+  "importance": "中",
+  "headline": "周知依頼 一覧",
+  "summary": "本通知は、臨床研究法における利益相反（COI）管理の新ガイダンスを示したものであり、令和8年4月20日から適用されますので、ご確認ください。",
+  "why": "",
+  "source": "日本乳癌学会",
+  "url": "https://www.jbcs.gr.jp/modules/info/index.php?content_id=38",
+  "track": "general",
+  "summary_tried": "2026-11-14"
+ },
+ {
+  "date": "2026-11-13",
+  "category": "MRI",
+  "importance": "中",
+  "headline": "RADIOLOGY PODCAST NETWORK 2026年11月16日",
+  "summary": "【RADIOLOGY PODCAST NETWORKからのお知らせ】2026年11月16日(月) 19:00からのRADIOLOGY PODCAST NETWORKは生放送でお届けします！スペシャルゲストは五月女...",
+  "why": "",
+  "source": "MRIfan.net",
+  "url": "https://mrifan.net/events/23286",
+  "track": "official",
+  "summary_tried": "2026-11-14"
  },
  {
   "date": "2026-11-12",

@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-11T04:55+09:00",
+ "checked_at": "2026-12-11T17:09+09:00",
  "items": [
   {
    "title": "スキルアップセミナー",
@@ -166,6 +166,19 @@
    "apply_start": "2026-12-14",
    "apply_end": "2027-01-08",
    "place": "JART"
+  },
+  {
+   "title": "第68回神奈川MRI技術研究会開催のお知らせ",
+   "url": "https://plaza.umin.ac.jp/~JMRTS/dl/kanagawaMR68kai.pdf",
+   "kind": "JMRTS",
+   "status": "",
+   "event_start": "2027-02-05",
+   "event_end": "2027-02-05",
+   "apply_start": "",
+   "apply_end": "",
+   "place": "オンライン",
+   "category": "MRI",
+   "source": "日本磁気共鳴専門技術者認定機構"
   },
   {
    "title": "第12回日本胎児ＭＲＩ研究会開催のお知らせ",
