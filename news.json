@@ -1,6 +1,18 @@
 [
   {
     "date": "2026-12-12",
+    "category": "その他",
+    "importance": "中",
+    "headline": "【日本画像医療システム工業会（JIRA）】「第23回医療機器導入実態調査」説明会 のご案内 - 日本診療放射線技師会",
+    "summary": "日本画像医療システム工業会（JIRA）主催の「第23回医療機器導入実態調査」説明会が、2027年1月5日～1月25日にオンデマンド形式で開催されます。医療機器の導入状況や安全性確保に関する調査結果を解説します。参加費無料、申込締切は1月22日17時です。",
+    "why": "対象者と回答期限を確認しておきましょう。",
+    "source": "日本診療放射線技師会",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IQ1FuUE1kLTk0WnhyS011UGFyVjdrcVhKTkVteE5Oc0cwRHVld1RrV3h3Y2stMU9Ncl8xRVdmOTF0OXNJX2xCRkMwWTF5cllXVmNnRHVtVUw?oc=5",
+    "track": "official",
+    "summary_tried": "2026-12-12"
+  },
+  {
+    "date": "2026-12-12",
     "category": "CT",
     "importance": "中",
     "headline": "年末年始休業のお知らせ誠に勝手ながら、2026年12月26日から2027年1月4日まで年末年始の休業とさせていただきます。休業期間中のお問い合わせにつきましては、2027年1月5日",
@@ -2387,18 +2399,6 @@
     "source": "厚生労働省",
     "url": "https://www.mhlw.go.jp/stf/newpage_77311.html",
     "track": "general",
-    "summary_tried": "2026-11-17"
-  },
-  {
-    "date": "2026-11-17",
-    "category": "核医学",
-    "importance": "中",
-    "headline": "日本核医学専門技師認定機構　機構概要",
-    "summary": "",
-    "why": "",
-    "source": "日本核医学会",
-    "url": "https://jsnm.org/archives/10455/",
-    "track": "official",
     "summary_tried": "2026-11-17"
   }
 ]
