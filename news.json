@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-12",
+    "category": "CT",
+    "importance": "中",
+    "headline": "年末年始休業のお知らせ誠に勝手ながら、2026年12月26日から2027年1月4日まで年末年始の休業とさせていただきます。休業期間中のお問い合わせにつきましては、2027年1月5日",
+    "summary": "誠に勝手ながら、2026年12月26日から2027年1月4日まで年末年始の休業とさせていただきます。休業期間中のお問い合わせにつきましては、2027年1月5日以降の回答とさせていただきます。ご迷惑をおかけいたしますが、何卒ご了承くださいますようお願い申し上げます。",
+    "why": "",
+    "source": "日本X線CT専門技師認定機構",
+    "url": "https://www.ct-ninteikikou.jp/#d20261212-83",
+    "track": "official",
+    "summary_tried": "2026-12-12"
+  },
+  {
+    "date": "2026-12-12",
+    "category": "教育",
+    "importance": "中",
+    "headline": "2026年度 オートプシー・イメージング認定診療放射線技師 更新講習会開催および認定更 新手続きのご案内 - 日本診療放射線技師会",
+    "summary": "2026年度オートプシー・イメージング（Ai）認定診療放射線技師の更新講習会および認定更新手続きのご案内です。日本オートプシー・イメージング技術学会（JSAiT）への認定業務移行に伴う更新要件、申込期間、受講方法、経過措置などをご確認ください。",
+    "why": "",
+    "source": "日本診療放射線技師会",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwV25UM1J2UmhNa3RWY1JjRGdBdjJyejRWd0FuRzJWSVZETS0tRkREdkVUcTZRTDlCUlZoaHNxWVNNNDd4Z1JCVjlQU04wR0JpcUhJeWJCMXM?oc=5",
+    "track": "official",
+    "summary_tried": "2026-12-12"
+  },
+  {
     "date": "2026-11-16",
     "category": "教育",
     "importance": "中",
@@ -2375,30 +2399,6 @@
     "source": "日本核医学会",
     "url": "https://jsnm.org/archives/10455/",
     "track": "official",
-    "summary_tried": "2026-11-17"
-  },
-  {
-    "date": "2026-11-17",
-    "category": "学術",
-    "importance": "中",
-    "headline": "学会誌64巻6号が公開されました。",
-    "summary": "学会誌64巻6号がWebブラウザ版KaLibとJ-STAGEで公開されました。 詳細は こちら をご参照ください。",
-    "why": "",
-    "source": "日本消化器がん検診学会",
-    "url": "https://www.jsgcs.or.jp/news/archives/1154",
-    "track": "general",
-    "summary_tried": "2026-11-17"
-  },
-  {
-    "date": "2026-11-17",
-    "category": "CT",
-    "importance": "低",
-    "headline": "Soombit.ai、シリーズAで120億ウォン調達 CT・MRI向け展開を加速 - 디지털투데이",
-    "summary": "",
-    "why": "",
-    "source": "디지털투데이",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa3pMbDlsVTZSRFZsM2F5N0JoT0JZdFZMOWotOXlnUmZQNzFkcUFOQ0w3MFc5eHA3ZWtxZy1SRnEwQ3loX25pdjk2d2RwNGp0eENJMHl3UWYyNk5scElBQk9zLUttZTY4VGpTS21nWnp0YVpEb2wxZHUxa0xJck1rcHBmb0ROaENZSnhvTlJtcFBwNWYyRVZlMWFKX1liNDlHVkQxRDZlRGlEMXJKRGNZMG0zWGdudEJfeWFKRERqUC1ONkxXSnhfTV85NWR3bjEtTHc?oc=5",
-    "track": "general",
     "summary_tried": "2026-11-17"
   }
 ]
